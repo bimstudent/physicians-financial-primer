@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 01 — Money Before Med School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<meta name="description" content="Module 01 of The Physician&#x27;s Financial Primer — Money Before Med School.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fin Primer">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-module="1">
+<header class="appbar">
+  <div class="appbar-inner">
+    <a href="index.html" aria-label="Home — all modules"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg><span>Home</span></a>
+    <span class="appbar-title"><span class="appbar-label">Module </span>01<span class="of"> of 07</span></span>
+    <button type="button" data-open-menu aria-haspopup="dialog" aria-controls="moduleMenu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span>Modules</span></button>
+  </div>
+  <div class="appbar-progress" aria-hidden="true"><span></span></div>
+</header>
+<dialog class="module-menu" id="moduleMenu" aria-label="All modules">
+  <div class="module-menu-head"><span>All modules</span><button type="button" class="module-menu-close" aria-label="Close menu">×</button></div>
+  <ol>
+      <li><a class="home-link" href="index.html"><span class="n">⌂</span><span class="t">Home — all modules</span></a></li>
+      <li><a href="1-money-before-med-school.html" aria-current="page"><span class="n">01</span><span class="t">Money Before Med School</span></a></li>
+      <li><a href="2-federal-loans.html"><span class="n">02</span><span class="t">Federal Loans Under the 2026 Rules</span></a></li>
+      <li><a href="3-private-loans-credit.html"><span class="n">03</span><span class="t">Private Loans &amp; Credit</span></a></li>
+      <li><a href="4-repayment-strategy.html"><span class="n">04</span><span class="t">Repayment, Forgiveness &amp; Strategy</span></a></li>
+      <li><a href="5-budgeting.html"><span class="n">05</span><span class="t">Budgeting on a Student &amp; Resident Salary</span></a></li>
+      <li><a href="6-investing.html"><span class="n">06</span><span class="t">Investing &amp; Long-Term Wealth</span></a></li>
+      <li><a href="7-wellness.html"><span class="n">07</span><span class="t">When the Numbers Feel Overwhelming</span></a></li>
+  </ol>
+</dialog>
+<div class="container">
+
+  <header class="masthead fade-in">
+    <div class="masthead-top">
+      <span>Vol. 01 · Module One</span>
+      <a href="index.html">← Home</a>
+      <span>Business in Medicine Club</span>
+    </div>
+    <h1 class="title">Money <em>Before</em> Med School</h1>
+    <p class="subtitle">The hierarchy of how to fund your education — and why getting this order right is worth more than any single financial decision that follows.</p>
+  </header>
+
+  <nav class="toc fade-in">
+    <h4>In this module</h4>
+    <ol>
+      <li><a href="#hierarchy">The aid hierarchy</a></li>
+      <li><a href="#cost">What med school actually costs</a></li>
+      <li><a href="#fafsa">FAFSA: what, when, why</a></li>
+      <li><a href="#scholarships">Scholarships &amp; institutional aid</a></li>
+      <li><a href="#service">Service-based programs</a></li>
+      <li><a href="#takeaways">What to remember</a></li>
+    </ol>
+  </nav>
+
+  <section id="hierarchy" class="fade-in">
+    <div class="section-label">§ 01 — Foundation</div>
+    <h2>Free money. Then federal. Then private.</h2>
+    <p class="lede">Before you borrow a single dollar, there's an order of operations. Most students discover it too late. The savings from getting this right — versus going straight to loans — can run into <strong>tens of thousands of dollars over the course of training.</strong></p>
+
+    <div class="interactive">
+      <div class="interactive-label">Interactive</div>
+      <h3>The aid hierarchy</h3>
+      <p style="margin-bottom:16px;">Tap each tier to see what belongs in it. Always exhaust the top before moving down.</p>
+      <div class="pyramid">
+        <div class="tier t1" onclick="showTier(1)">
+          <span class="label">1. Free money</span>
+          <span class="sub">Best · No repayment</span>
+        </div>
+        <div class="tier t2" onclick="showTier(2)">
+          <span class="label">2. Service commitments</span>
+          <span class="sub">Trade time for tuition</span>
+        </div>
+        <div class="tier t3" onclick="showTier(3)">
+          <span class="label">3. Federal loans</span>
+          <span class="sub">Borrower protections, fixed rates</span>
+        </div>
+        <div class="tier t4" onclick="showTier(4)">
+          <span class="label">4. Private loans</span>
+          <span class="sub">Last resort · Fewest protections</span>
+        </div>
+      </div>
+      <div id="tier-1" class="tier-detail">
+        <h4>Tier 1 — Free Money</h4>
+        <p><strong>What:</strong> Scholarships, grants, fellowships, employer tuition benefits, family contributions.</p>
+        <p><strong>Why it's first:</strong> You never pay it back. Each dollar here is a dollar you don't borrow at 9% interest, which is a dollar you don't pay back twice over twenty years.</p>
+        <p><strong>How to find it:</strong> Your school's financial aid office, the AAMC scholarship database, specialty society awards, identity-based and community-based foundations, your undergrad alumni network.</p>
+      </div>
+      <div id="tier-2" class="tier-detail">
+        <h4>Tier 2 — Service Commitments</h4>
+        <p><strong>What:</strong> Programs that pay for some or all of medical school in exchange for years of service. The Military Health Professions Scholarship Program (HPSP), the National Health Service Corps (NHSC), Indian Health Service, VA programs, state-level rural-service programs.</p>
+        <p><strong>The trade:</strong> Typically one year of service per year of funding. Real commitments — choose only if the career fits.</p>
+        <p><strong>Why it ranks here:</strong> Often functionally equivalent to free money, but you're paying with future career choices. Worth less than Tier 1 if the service path doesn't already appeal to you.</p>
+      </div>
+      <div id="tier-3" class="tier-detail">
+        <h4>Tier 3 — Federal Loans</h4>
+        <p><strong>What:</strong> Direct Unsubsidized Loans from the U.S. Department of Education. As of July 2026: capped at $50,000/year and $200,000 lifetime for professional students.</p>
+        <p><strong>Why before private:</strong> Fixed rates, defined borrower protections, eligibility for federal repayment plans and forgiveness programs (including PSLF).</p>
+        <p><strong>The next module covers this in detail.</strong></p>
+      </div>
+      <div id="tier-4" class="tier-detail">
+        <h4>Tier 4 — Private Loans</h4>
+        <p><strong>What:</strong> Loans from banks, credit unions, or online lenders. Used to fill the gap between cost of attendance and federal/scholarship funding.</p>
+        <p><strong>Why last:</strong> Credit-based pricing (your rate depends on you and possibly a cosigner). Often variable rates. No income-driven repayment, no federal forgiveness, fewer hardship protections.</p>
+        <p><strong>When unavoidable:</strong> If federal caps don't cover your cost of attendance and you haven't qualified for enough scholarships or service programs. Module 3 covers this carefully.</p>
+      </div>
+    </div>
+
+    <div class="pull">"Borrowing is a tool, not a default. The question is never 'how much loan do I take out?' — it's 'how much can I avoid borrowing first?'"</div>
+  </section>
+
+  <section id="cost">
+    <div class="section-label">§ 02 — The Number</div>
+    <h2>What does medical school actually cost?</h2>
+    <p>Medical schools publish a <strong>Cost of Attendance (COA)</strong>: the school's official estimate of what one year will cost a typical student. It's the ceiling on the total amount of financial aid you can receive — scholarships (including NHSC, HPSP, institutional, and third-party awards), federal loans, and private loans combined — and it includes more than tuition.</p>
+
+    <h3 style="margin-top:32px;">What's in a Cost of Attendance</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Component</th><th>What it includes</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Tuition &amp; fees</strong></td><td>The school's published price for instruction, plus required fees.</td></tr>
+        <tr><td><strong>Living expenses</strong></td><td>An allowance for housing, food, transportation, and personal expenses for the academic year.</td></tr>
+        <tr><td><strong>Books &amp; supplies</strong></td><td>Required texts, study resources (UWorld, Anki subscriptions, etc.), equipment.</td></tr>
+        <tr><td><strong>Health insurance</strong></td><td>School-sponsored or external — most schools require coverage.</td></tr>
+        <tr><td><strong>Loan fees</strong></td><td>Federal origination fees on the loans themselves (built into the COA estimate).</td></tr>
+        <tr><td><strong>Misc. allowances</strong></td><td>Licensing exam fees (USMLE), residency interview travel (4th year), one-time technology purchases.</td></tr>
+      </tbody>
+    </table></div>
+
+    <p style="margin-top:24px;">Cost of attendance varies enormously by school — typical published totals range from roughly $60,000 to over $100,000 per year. <strong>Your COA is the most important number you don't yet know.</strong> Find it on your school's financial aid page.</p>
+
+    <div class="pull">A key shift in 2026: federal loan caps for professional students ($50,000/year) will be <em>below</em> the cost of attendance at many medical schools. The gap has to come from somewhere — scholarships, savings, or private loans.</div>
+  </section>
+
+  <section id="fafsa">
+    <div class="section-label">§ 03 — The Form</div>
+    <h2>FAFSA: what it is, when to file, why it matters</h2>
+    <p>The <strong>Free Application for Federal Student Aid</strong> — FAFSA — is the single application that determines your eligibility for federal student aid (loans, work-study, and some grants), and it's used by almost every medical school to determine institutional need-based aid.</p>
+
+    <dl class="terms">
+      <div class="term">
+        <dt>FAFSA <span class="pronounce">/faf · suh/</span></dt>
+        <dd>The federal application that opens access to federal student aid programs. Required for federal loans, recommended (and often required) for institutional aid.</dd>
+      </div>
+      <div class="term">
+        <dt>SAI <span class="pronounce">/es · ay · eye/</span></dt>
+        <dd>Student Aid Index. The number FAFSA calculates from your financial info; schools use it to figure out how much aid you "need." Replaced the old "EFC" (Expected Family Contribution).</dd>
+      </div>
+      <div class="term">
+        <dt>Financial Aid Offer</dt>
+        <dd>The document your school sends after FAFSA, listing the aid (grants, scholarships, loans) being offered for the upcoming year. Formerly called an "award letter" — the Department of Education asked schools to move away from that term.</dd>
+      </div>
+      <div class="term">
+        <dt>Cost of Attendance (COA)</dt>
+        <dd>The maximum aid you can receive in a year (scholarships, federal loans, and private loans combined). Includes tuition, living expenses, books, fees, and insurance.</dd>
+      </div>
+    </dl>
+
+    <h3 style="margin-top:32px;">Dependent vs. independent — and why it matters</h3>
+    <p>FAFSA classifies you as either dependent or independent. The classification determines whose financial information is required. <strong>All medical students are classified as independent on FAFSA</strong> — graduate and professional students qualify automatically.</p>
+
+    <div class="table-scroll table-scroll--wide"><table>
+      <thead><tr><th></th><th>Independent (all med students)</th><th>Dependent</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Who qualifies</strong></td><td>Anyone in a graduate or professional program, age 24+, married, has dependents, veteran, or other defined criteria.</td><td>Typically undergraduates under 24 with no qualifying circumstances.</td></tr>
+        <tr><td><strong>Whose income counts on FAFSA</strong></td><td>Yours (and a spouse's, if married).</td><td>Yours and your parents'.</td></tr>
+        <tr><td><strong>Med school context</strong></td><td>Automatic — every med student is independent on FAFSA. Some schools may still request parental information for their own institutional aid programs, but your FAFSA classification remains Independent.</td><td>Does not apply in med school.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 style="margin-top:32px;">FAFSA timing</h3>
+    <p>FAFSA is filed annually. File as early as the cycle opens — some institutional aid is first-come, first-served.</p>
+
+    <div class="table-scroll table-scroll--wide"><table>
+      <thead><tr><th>FAFSA cycle opens</th><th>Tax year used</th><th>For matriculation in</th></tr></thead>
+      <tbody>
+        <tr><td>October 2025</td><td>2024 tax return</td><td>August 2026</td></tr>
+        <tr><td>October 2026</td><td>2025 tax return</td><td>August 2027</td></tr>
+        <tr><td>October 2027</td><td>2026 tax return</td><td>August 2028</td></tr>
+      </tbody>
+    </table></div>
+
+    <p style="margin-top:24px;">You'll need your Social Security number, the relevant federal tax return, and records of untaxed income and assets. Federal aid did not disappear under the 2026 changes — amounts and repayment rules shifted, but FAFSA remains the gateway. Don't skip it on the assumption that you "won't qualify."</p>
+  </section>
+
+  <section id="scholarships">
+    <div class="section-label">§ 04 — Free Money</div>
+    <h2>Scholarships &amp; institutional aid</h2>
+    <p>Scholarships fall into roughly three buckets: those from your medical school itself (institutional), those from outside organizations (private/foundation), and those tied to identity, geography, or specialty interest.</p>
+
+    <h3>The institutional bucket</h3>
+    <p>This is usually the largest single source of "free money" for medical students. Your school may award merit-based scholarships at admission or named scholarships from donor funds. Many of these are automatic if you qualify, while others require a separate application. Medical schools are often actively working to secure additional scholarship funding for students; however, <strong>scholarship availability and award amounts are not guaranteed</strong>. Ask your Admissions or Financial Aid Office directly about what scholarships are available and what you need to do to be considered. Questions regarding the scholarship process at the College of Medicine can be directed to <a class="external" href="mailto:COMAdmissions@roseman.edu">COMAdmissions@roseman.edu</a>.</p>
+
+    <h3 style="margin-top:24px;">External scholarships</h3>
+    <p>The AAMC maintains a searchable database of state, federal, and private scholarship and loan repayment programs. Specialty societies (AMA, AAFP, AAP, ACOG, etc.), identity-based foundations, regional medical societies, and many private foundations offer scholarships ranging from a few hundred dollars to full tuition.</p>
+
+    <p>Use the AAMC database as your starting point: <a class="external" href="https://students-residents.aamc.org/first/loan-repayment-forgiveness-scholarship-and-other-programs-database" target="_blank" rel="noopener noreferrer">Loan Repayment, Forgiveness, Scholarship, and Other Programs Database →</a></p>
+
+    <div class="admin-placeholder">
+      <h4>Roseman scholarship guidance (to be added by Admissions)</h4>
+      <p>At Roseman, all institutional scholarships are administered through the Admissions Office, and <strong>no separate application is required</strong> for any of them. Specific scholarship names, amounts, and eligibility details to be added by Admissions.</p>
+    </div>
+
+    <h3 style="margin-top:24px;">A realistic note</h3>
+    <p>Outside scholarships rarely cover the bulk of medical school costs. They're worth pursuing — every dollar counts — but the institutional and service-based programs in this module are typically the high-impact targets. Don't spend forty hours chasing a $500 essay contest when there's a $20,000 institutional scholarship application you haven't completed.</p>
+  </section>
+
+  <section id="service">
+    <div class="section-label">§ 05 — Service Programs</div>
+    <h2>Trading time for tuition</h2>
+    <p>Several federal and state programs will pay for medical school — in some cases entirely — in exchange for a defined period of service after graduation. These aren't loans. The money doesn't have to be repaid <em>if</em> you complete the service obligation.</p>
+
+    <div class="table-scroll table-scroll--wide"><table>
+      <thead><tr><th>Program</th><th>What it covers</th><th>What you owe</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>HPSP</strong><br><span style="font-size:12px;opacity:0.7;">(Military)</span></td>
+          <td>Full tuition, fees, monthly stipend; Army, Navy, or Air Force.</td>
+          <td>Active duty service, typically year-for-year (minimum 3 years).</td>
+        </tr>
+        <tr>
+          <td><strong>NHSC Scholarship</strong></td>
+          <td>Tuition, fees, monthly stipend.</td>
+          <td>Year-for-year service in an underserved area after residency (minimum 2 years).</td>
+        </tr>
+        <tr>
+          <td><strong>IHS Scholarship</strong></td>
+          <td>Tuition, fees, stipend.</td>
+          <td>Year-for-year service at an Indian Health Service facility (minimum 2 years).</td>
+        </tr>
+        <tr>
+          <td><strong>VA HPSP</strong></td>
+          <td>Tuition, fees, stipend.</td>
+          <td>Service at a VA medical facility after residency.</td>
+        </tr>
+        <tr>
+          <td><strong>State LRPs</strong></td>
+          <td>Varies — typically loan repayment after graduation rather than tuition coverage.</td>
+          <td>Service in designated areas; commitments vary by state.</td>
+        </tr>
+        <tr>
+          <td><strong>USPHS Commissioned Corps</strong></td>
+          <td>Various scholarship and repayment options.</td>
+          <td>Service in federal public health roles.</td>
+        </tr>
+      </tbody>
+    </table></div>
+
+    <div class="pull">These programs are extraordinarily generous to the right candidate, and a significant trap for the wrong one. If you wouldn't choose military medicine, primary care in a rural town, or VA practice on its own merits — don't choose it for the scholarship.</div>
+
+    <h3 style="margin-top:32px;">How to evaluate a service commitment</h3>
+    <p>Ask: would I want this career path even if no money were involved? What's my flexibility to choose specialty and location? What's the lifestyle of working physicians in this program? Talk to alumni who've finished their commitment — not just current scholarship recipients.</p>
+
+    <p>The AAMC database (linked above) lists most of these programs with current details. The <a class="external" href="https://students-residents.aamc.org/financial-aid/loan-forgiveness-loan-repayment-assistance-programs-and-scholarships" target="_blank" rel="noopener noreferrer">AAMC service programs hub</a> is a good starting point.</p>
+  </section>
+
+  <section id="takeaways" class="takeaways">
+    <h3>What to carry forward</h3>
+    <ul>
+      <li>Order matters. Free money first, then service-based programs, then federal loans, then private loans. Each tier has a cost — even Tier 1 takes time and effort.</li>
+      <li>Cost of Attendance is your most important number. Find yours before you do anything else.</li>
+      <li>File FAFSA every year. Don't skip it on the assumption that you "won't qualify" for anything.</li>
+      <li>Institutional aid usually dwarfs external scholarships in dollar value. Ask your FA office what's available before you spend hours on small outside applications.</li>
+      <li>Service-based programs are powerful but binding. Choose them only if the underlying career fits.</li>
+      <li>Under the 2026 federal rules, federal caps may not cover your full Cost of Attendance. The gap means scholarships and service programs matter more, not less.</li>
+    </ul>
+  </section>
+
+  <div class="disclaimer-block">
+    <p><strong>Disclaimer:</strong> These modules are designed to help you understand financial definitions and familiarize yourself with common financial terms. However, we are not financial planners, and ultimately, all financial decisions are your responsibility.</p>
+  </div>
+
+  <footer>
+    <span><a href="index.html"><span class="dir">Back</span>All modules</a></span>
+    <span><a href="2-federal-loans.html"><span class="dir">Next</span>Federal Loans Under the 2026 Rules</a></span>
+  </footer>
+</div>
+
+<script>
+  function showTier(n) {
+    document.querySelectorAll('.tier-detail').forEach(d => d.classList.remove('active'));
+    document.getElementById('tier-' + n).classList.add('active');
+    document.getElementById('tier-' + n).scrollIntoView({ behavior:'smooth', block:'nearest' });
+  }
+</script>
+</body>
+</html>
