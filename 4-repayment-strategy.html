@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 04 — Repayment, Forgiveness &amp; Strategy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script src="assets/vendor/chart.umd.min.js"></script>
+<meta name="description" content="Module 04 of The Physician&#x27;s Financial Primer — Repayment, Forgiveness &amp; Strategy.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fin Primer">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-module="4">
+<header class="appbar">
+  <div class="appbar-inner">
+    <a href="index.html" aria-label="Home — all modules"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg><span>Home</span></a>
+    <span class="appbar-title"><span class="appbar-label">Module </span>04<span class="of"> of 07</span></span>
+    <button type="button" data-open-menu aria-haspopup="dialog" aria-controls="moduleMenu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span>Modules</span></button>
+  </div>
+  <div class="appbar-progress" aria-hidden="true"><span></span></div>
+</header>
+<dialog class="module-menu" id="moduleMenu" aria-label="All modules">
+  <div class="module-menu-head"><span>All modules</span><button type="button" class="module-menu-close" aria-label="Close menu">×</button></div>
+  <ol>
+      <li><a class="home-link" href="index.html"><span class="n">⌂</span><span class="t">Home — all modules</span></a></li>
+      <li><a href="1-money-before-med-school.html"><span class="n">01</span><span class="t">Money Before Med School</span></a></li>
+      <li><a href="2-federal-loans.html"><span class="n">02</span><span class="t">Federal Loans Under the 2026 Rules</span></a></li>
+      <li><a href="3-private-loans-credit.html"><span class="n">03</span><span class="t">Private Loans &amp; Credit</span></a></li>
+      <li><a href="4-repayment-strategy.html" aria-current="page"><span class="n">04</span><span class="t">Repayment, Forgiveness &amp; Strategy</span></a></li>
+      <li><a href="5-budgeting.html"><span class="n">05</span><span class="t">Budgeting on a Student &amp; Resident Salary</span></a></li>
+      <li><a href="6-investing.html"><span class="n">06</span><span class="t">Investing &amp; Long-Term Wealth</span></a></li>
+      <li><a href="7-wellness.html"><span class="n">07</span><span class="t">When the Numbers Feel Overwhelming</span></a></li>
+  </ol>
+</dialog>
+<div class="container">
+  <header class="masthead">
+    <div class="masthead-top">
+      <span>Vol. 01 · Module Four</span>
+      <a href="index.html">← Home</a>
+      <span>Business in Medicine Club</span>
+    </div>
+    <h1 class="title">Repayment, <em>Forgiveness</em> &amp; Strategy</h1>
+    <p class="subtitle">The new landscape after July 2026 — your two repayment plans, the forgiveness programs that survived, and the in-school decisions that compound for twenty years.</p>
+  </header>
+
+  <nav class="toc">
+    <h4>In this module</h4>
+    <ol>
+      <li><a href="#landscape">The new landscape</a></li>
+      <li><a href="#standard">The Tiered Standard Plan</a></li>
+      <li><a href="#rap">The Repayment Assistance Plan (RAP)</a></li>
+      <li><a href="#pslf">PSLF: the rules you must know</a></li>
+      <li><a href="#other">Other forgiveness paths</a></li>
+      <li><a href="#in-school">In-school strategies</a></li>
+      <li><a href="#residency">Residency strategies</a></li>
+      <li><a href="#refinance">Refinancing: when and why</a></li>
+      <li><a href="#calculator">Interactive: amortization explorer</a></li>
+      <li><a href="#takeaways">What to remember</a></li>
+    </ol>
+  </nav>
+
+  <section id="landscape">
+    <div class="section-label">§ 01 — Orientation</div>
+    <h2>The new repayment landscape</h2>
+    <p class="lede">Before July 2026, federal borrowers chose among five or more repayment plans. After July 2026, new borrowers choose between <strong>exactly two</strong>: the Tiered Standard Plan, or the new Repayment Assistance Plan (RAP). The old SAVE, PAYE, IBR, ICR, Graduated, and Extended plans are unavailable to new borrowers.</p>
+
+    <p>This simplification is real — and it changes how you should think about strategy. The new playbook depends on three things: whether you're pursuing PSLF, your expected income trajectory, and how aggressive you want to be on payoff.</p>
+
+    <div class="alert">
+      <span class="tag">Reminder</span>
+      <p>The two-plan rule applies to <em>new</em> borrowers — students who first borrowed on or after July 1, 2026, or who consolidate/begin a new program after that date. <strong>All matriculating medical students from Fall 2026 onward are new borrowers and will be limited to the Tiered Standard Plan or RAP from day one.</strong> Currently enrolled students who borrowed before the cutoff may retain access to older plans for their current program. Verify your status with your FA office.</p>
+    </div>
+  </section>
+
+  <section id="standard">
+    <div class="section-label">§ 02 — Plan One</div>
+    <h2>The Tiered Standard Plan</h2>
+    <div class="plan-card">
+      <div class="meta">Plan 1 of 2 · Available to all new borrowers</div>
+      <h4>Tiered Standard Plan</h4>
+      <p>Fixed monthly payments over a term that depends on how much you borrowed. Larger balances get longer terms. Term ranges from 10 to 25 years.</p>
+      <p style="margin-top:16px;"><strong>Best for:</strong> Borrowers who can afford the higher payment, who aren't pursuing PSLF, and who want the lowest total interest paid.</p>
+      <p><strong>Watch out for:</strong> Tiered Standard payments are calculated based on the amount borrowed, not your income. During residency, the payment may be unaffordable on resident salary — making this plan unsuitable as a default while in training. Also: <strong>payments made under the Tiered Standard Plan do not count toward PSLF</strong> — only RAP payments count.</p>
+    </div>
+
+    <h3 style="margin-top:32px;">How the term tiers work</h3>
+    <p>The Tiered Standard Plan uses graduated terms based on principal balance. Larger debt = longer term. Specific tiers may evolve as final regulations are issued; the general principle is that higher-borrowing students will see terms closer to 25 years, while smaller balances pay off in 10. Confirm current tiers at studentaid.gov.</p>
+  </section>
+
+  <section id="rap">
+    <div class="section-label">§ 03 — Plan Two</div>
+    <h2>The Repayment Assistance Plan (RAP)</h2>
+    <div class="plan-card">
+      <div class="meta">Plan 2 of 2 · Income-driven, 30-year term</div>
+      <h4>Repayment Assistance Plan</h4>
+      <p>An income-driven plan: monthly payment is tiered based on your adjusted gross income, with the goal of keeping payments manageable relative to earnings. After 30 years of qualifying payments, any remaining balance is forgiven (the forgiven amount may be taxable — verify current treatment).</p>
+      <p style="margin-top:16px;"><strong>Two important built-in protections (subject to final regulations):</strong></p>
+      <ul style="list-style:none; margin:8px 0 16px;">
+        <li style="padding:6px 0;">• <strong>Interest waiver.</strong> If your monthly payment is less than the interest accruing that month, the unpaid interest is waived. Your balance doesn't grow from unpaid interest the way it would under older income-driven plans.</li>
+        <li style="padding:6px 0;">• <strong>$50 principal subsidy.</strong> If your monthly payment doesn't reduce principal by at least $50 in a given month, the government adds a subsidy so your principal goes down by $50 anyway. Your balance still moves in the right direction even on very small payments.</li>
+      </ul>
+      <p style="margin-top:16px;"><strong>Best for:</strong> Borrowers in low-income periods (notably residency), borrowers pursuing PSLF, borrowers whose total balance is large relative to expected income.</p>
+      <p><strong>Watch out for:</strong> 30 years is a long time. Final regulations may still refine income brackets, payment formulas, and the protections above — confirm current details with studentaid.gov.</p>
+    </div>
+
+    <h3 style="margin-top:32px;">RAP vs. the old IDR plans</h3>
+    <p>RAP replaces SAVE, PAYE, IBR, and ICR for new borrowers. It's broadly similar in concept — income-tiered monthly payments with eventual forgiveness — but the specific income brackets, payment formulas, interest subsidies, and forgiveness timeline are new. Don't carry over assumptions from older IDR guides without checking against current RAP rules.</p>
+
+    <p>The AAMC's <a class="external" href="https://students-residents.aamc.org/financial-aid-resources/medloans-organizer-and-calculator-mloc" target="_blank" rel="noopener noreferrer">MedLoans Organizer and Calculator (MLOC)</a> is being updated to model the new RAP plan. As regulations finalize, it will be your most reliable scenario tool.</p>
+  </section>
+
+  <section id="pslf">
+    <div class="section-label">§ 04 — Forgiveness, Real</div>
+    <h2>Public Service Loan Forgiveness (PSLF)</h2>
+    <p>PSLF survives the 2026 changes. For physicians who work in qualifying employment, it's potentially the single most valuable repayment tool that exists.</p>
+
+    <h3 style="margin-top:24px;">How it works</h3>
+    <p>If you make 120 qualifying monthly payments (10 years) while working full-time for a qualifying employer, the remaining federal loan balance is forgiven — tax-free.</p>
+
+    <h3 style="margin-top:24px;">What counts as qualifying employment</h3>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:8px 0;">• U.S. federal, state, local, or tribal government (any role).</li>
+      <li style="padding:8px 0;">• 501(c)(3) tax-exempt nonprofit organizations (many academic medical centers and large hospitals qualify).</li>
+      <li style="padding:8px 0;">• Certain other nonprofits providing specific public services.</li>
+      <li style="padding:8px 0;">• Full-time employment — defined federally, but generally 30+ hours/week.</li>
+    </ul>
+
+    <h3>What counts as a qualifying payment</h3>
+    <p>Under the new framework, <strong>only payments made under RAP toward Direct Loans (federal) count toward PSLF</strong>. Payments made under the Tiered Standard Plan do <em>not</em> qualify. Practically, this means anyone pursuing PSLF should be on RAP throughout their qualifying-employment years. The mechanics are continuing to be clarified by the Department of Education.</p>
+
+    <h3 style="margin-top:24px;">Why this matters for physicians</h3>
+    <p>Residency is roughly 3-7 years, depending on specialty. Those years count toward your 120 payments if you're working at a qualifying employer (most academic medical centers and many large hospital systems qualify). For physicians who plan to work in academic medicine or large nonprofit health systems, PSLF can forgive a significant balance — but only if you're tracking it carefully from day one.</p>
+
+    <div class="pull">PSLF doesn't punish you for choosing private practice later. It rewards you for the years you spend in qualifying employment. Many physicians do residency at a qualifying employer (3-7 free years of credit) and then leave — without PSLF being central to their long-term plan.</div>
+
+    <h3 style="margin-top:32px;">Tracking PSLF correctly</h3>
+    <p>Submit a PSLF Employment Certification form annually for every qualifying employer. Don't wait until year 9 to verify your payments count. The form is free, takes about 15 minutes, and prevents costly surprises later. <a class="external" href="https://studentaid.gov/manage-loans/forgiveness-cancellation/public-service" target="_blank" rel="noopener noreferrer">Federal PSLF resources →</a></p>
+  </section>
+
+  <section id="other">
+    <div class="section-label">§ 05 — More Paths</div>
+    <h2>Other forgiveness and repayment-assistance paths</h2>
+    <p>PSLF isn't the only forgiveness program. Several others are specific to medical careers in particular settings:</p>
+
+    <div class="table-scroll table-scroll--wide"><table>
+      <thead><tr><th>Program</th><th>What it offers</th><th>What's required</th></tr></thead>
+      <tbody>
+        <tr><td><strong>NHSC Loan Repayment</strong></td><td>Up to $50,000-$75,000+ tax-free loan repayment.</td><td>2 years full-time clinical service in a Health Professional Shortage Area.</td></tr>
+        <tr><td><strong>NHSC Substance Use Disorder LRP</strong></td><td>Loan repayment for addiction-focused clinicians.</td><td>3 years working at approved sites treating SUD.</td></tr>
+        <tr><td><strong>IHS Loan Repayment</strong></td><td>Loan repayment for service at Indian Health Service facilities.</td><td>2-year initial commitment, renewable.</td></tr>
+        <tr><td><strong>VA Education Debt Reduction Program</strong></td><td>Up to $200,000 over 5 years for qualifying VA employees.</td><td>Employment in VA-designated shortage specialties/locations.</td></tr>
+        <tr><td><strong>Military HPLRP</strong></td><td>Loan repayment for military physicians (separate from HPSP).</td><td>Service commitment to Army, Navy, or Air Force.</td></tr>
+        <tr><td><strong>State LRPs</strong></td><td>Varies widely. Some states offer $25,000-$100,000+ for service in underserved areas.</td><td>Service commitments vary; usually 2-4 years in designated locations.</td></tr>
+      </tbody>
+    </table></div>
+
+    <p style="margin-top:16px;">The AAMC's <a class="external" href="https://students-residents.aamc.org/first/loan-repayment-forgiveness-scholarship-and-other-programs-database" target="_blank" rel="noopener noreferrer">searchable database</a> lists most of these with current eligibility and terms.</p>
+  </section>
+
+  <section id="in-school">
+    <div class="section-label">§ 06 — While in Med School</div>
+    <h2>What you can actually do while you're still a student</h2>
+    <p>The clearest in-school strategies — small, boring, high-impact:</p>
+
+    <h3>Pay the interest, if you can</h3>
+    <p>Direct Unsubsidized loans accrue interest from disbursement. If you can pay just the monthly interest while in school — even partially — you prevent that interest from capitalizing onto your principal at the end of grace. On a $50,000 first-year loan at 8.5%, monthly interest is roughly $350. Even paying $100/month meaningfully reduces what capitalizes.</p>
+
+    <h3 style="margin-top:24px;">Borrow only what you need</h3>
+    <p>Your Cost of Attendance includes a generous living allowance. You're not required to borrow the full amount. Each dollar you don't borrow saves you roughly $1.50-$2.00 over a typical repayment term. Live frugally during med school not because it's noble, but because it's mathematically powerful.</p>
+
+    <h3 style="margin-top:24px;">Pursue scholarships every year</h3>
+    <p>Scholarships exist for current students, not just incoming ones. Donor scholarships, specialty society awards, and external opportunities are available throughout med school. The institutional FA office knows which are open at any time.</p>
+
+    <h3 style="margin-top:24px;">Track your debt</h3>
+    <p>Know your total balance, by loan, at the end of each year. Use studentaid.gov to pull your federal loan summary. Set up an account with each private lender if you have any. The AAMC's MLOC is a free tracker built for this.</p>
+
+    <h3 style="margin-top:24px;">Build (or maintain) credit</h3>
+    <p>If you have a credit card already, keep it active and paid in full every month. If you don't have one, consider opening one early in med school. A 4-year history of responsible card usage during med school dramatically improves your terms for private loans, mortgages, and refinancing later.</p>
+  </section>
+
+  <section id="residency">
+    <div class="section-label">§ 07 — In Training</div>
+    <h2>Residency: the decision year</h2>
+    <p>Residency is when most of your repayment strategy crystallizes. Resident salary (typically $60,000-$75,000) is below the monthly Tiered Standard payment on a typical med school debt load. You'll need to choose carefully.</p>
+
+    <h3>The basic decision tree</h3>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:10px 0; border-bottom:1px dashed rgba(26,20,16,0.15);">• <strong>Pursuing PSLF?</strong> RAP during residency. Lower payments count toward your 120, and you preserve federal forgiveness eligibility.</li>
+      <li style="padding:10px 0; border-bottom:1px dashed rgba(26,20,16,0.15);">• <strong>Want to refinance soon?</strong> Likely don't refinance during residency — your future income isn't yet credit-visible. Wait until early attending years for best private rates.</li>
+      <li style="padding:10px 0; border-bottom:1px dashed rgba(26,20,16,0.15);">• <strong>Going into private practice and want to pay off fast?</strong> Stay on RAP during residency for affordability, then aggressively prepay or refinance as an attending.</li>
+      <li style="padding:10px 0;">• <strong>Considering deferment or forbearance?</strong> Generally avoid unless necessary — interest accrues, may capitalize later, and these months don't count toward PSLF.</li>
+    </ul>
+
+    <div class="alert">
+      <span class="tag">Don't skip</span>
+      <p>If you're pursuing PSLF, submit the Employment Certification form every year of residency. Confirm with HR that your training program is operated by a qualifying employer (some affiliated entities are not). This is the single most common mistake costing physicians PSLF eligibility.</p>
+    </div>
+  </section>
+
+  <section id="refinance">
+    <div class="section-label">§ 08 — Refinancing</div>
+    <h2>Refinancing: when it makes sense, and what you lose</h2>
+    <p>Refinancing means a private lender pays off your existing loans (federal or private) and replaces them with a new private loan at — usually — a lower rate.</p>
+
+    <h3>When it makes sense</h3>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:8px 0;">• You're an attending with stable, high income.</li>
+      <li style="padding:8px 0;">• You've abandoned (or never planned on) PSLF.</li>
+      <li style="padding:8px 0;">• Current market rates are meaningfully below what you're paying.</li>
+      <li style="padding:8px 0;">• You can absorb the loss of federal protections.</li>
+    </ul>
+
+    <h3>What you permanently lose when you refinance federal loans</h3>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:8px 0;">• PSLF eligibility — gone forever.</li>
+      <li style="padding:8px 0;">• Access to RAP (income-driven plan).</li>
+      <li style="padding:8px 0;">• Federal hardship deferment and forbearance options.</li>
+      <li style="padding:8px 0;">• Death and disability discharge (the private lender's policy may differ).</li>
+    </ul>
+
+    <div class="pull">Refinancing is permanent. There is no path back to federal protections once you refinance with a private lender. The rate savings need to outweigh the value of what you're giving up — which is easy to calculate as an attending in private practice, and difficult to calculate during residency.</div>
+
+    <h3 style="margin-top:32px;">A common mistake</h3>
+    <p>Refinancing during residency to get a lower rate, then realizing in year 3 you'd benefit from PSLF or RAP — and being permanently locked out. <strong>Generally: don't refinance federal loans until you're an attending with a clear sense of your career trajectory and whether forgiveness matters to you.</strong></p>
+  </section>
+
+  <section id="calculator">
+    <div class="section-label">§ 09 — Interactive</div>
+    <h2>Amortization explorer</h2>
+    <p>This shows what the math actually does. Move the sliders, watch the totals, try scenarios.</p>
+
+    <div class="interactive">
+      <div class="interactive-label">Try it</div>
+
+      <div class="scenarios">
+        <button onclick="setScenario(50000, 8.5, 10, this)" class="active">$50K, 10yr</button>
+        <button onclick="setScenario(200000, 8.5, 10, this)">$200K, 10yr Tiered Std</button>
+        <button onclick="setScenario(200000, 8.5, 25, this)">$200K, 25yr extended</button>
+        <button onclick="setScenario(200000, 8.5, 30, this)">$200K, 30yr RAP est.</button>
+        <button onclick="setScenario(200000, 5.5, 10, this)">$200K, refinanced</button>
+      </div>
+
+      <div class="controls">
+        <div class="control">
+          <label>Principal <span class="val" id="principalVal">$50,000</span></label>
+          <input type="range" id="principal" min="10000" max="400000" step="5000" value="50000">
+        </div>
+        <div class="control">
+          <label>Interest rate <span class="val" id="rateVal">8.5%</span></label>
+          <input type="range" id="rate" min="3" max="12" step="0.1" value="8.5">
+        </div>
+        <div class="control">
+          <label>Term (years) <span class="val" id="termVal">10</span></label>
+          <input type="range" id="term" min="5" max="30" step="1" value="10">
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="label">Monthly payment</div>
+          <div class="value" id="monthly">$620</div>
+        </div>
+        <div class="stat">
+          <div class="label">Total interest paid</div>
+          <div class="value accent" id="totalInterest">$24,393</div>
+        </div>
+        <div class="stat">
+          <div class="label">Total paid</div>
+          <div class="value" id="totalPaid">$74,393</div>
+        </div>
+        <div class="stat">
+          <div class="label">Interest as % of principal</div>
+          <div class="value moss" id="ratio">49%</div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas id="amortChart"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section id="takeaways" class="takeaways">
+    <h3>What to carry forward</h3>
+    <ul>
+      <li>For new borrowers, the federal repayment menu has two items: the Tiered Standard Plan, or the Repayment Assistance Plan (RAP).</li>
+      <li>RAP is generally the right choice during residency: lower payments, PSLF-compatible, manageable on resident salary.</li>
+      <li>PSLF survives and is more valuable than ever for physicians working at qualifying employers. Certify employment annually.</li>
+      <li>Refinancing is permanent — you lose all federal protections, including PSLF. Don't refinance until you're an attending and certain.</li>
+      <li>In-school strategies (paying interest, borrowing less, scholarships) compound. Small now equals large later.</li>
+      <li>Authoritative current details live at studentaid.gov and the AAMC Money Management Platform (formerly AAMC FIRST). This module gives you the framework — they give you the current numbers.</li>
+    </ul>
+  </section>
+
+  <div class="disclaimer-block">
+    <p><strong>Disclaimer:</strong> These modules are designed to help you understand financial definitions and familiarize yourself with common financial terms. However, we are not financial planners, and ultimately, all financial decisions are your responsibility.</p>
+  </div>
+
+  <footer>
+    <span><a href="3-private-loans-credit.html"><span class="dir">Previous</span>Private Loans &amp; Credit</a></span>
+    <span><a href="5-budgeting.html"><span class="dir">Next</span>Budgeting</a></span>
+  </footer>
+</div>
+
+<script>
+  const fmt$ = n => '$' + Math.round(n).toLocaleString();
+  function calcLoan(P, annualR, years) {
+    const r = annualR/100/12, n = years*12;
+    if (r === 0) return { monthly: P/n, schedule: [], total: P };
+    const monthly = P * (r * Math.pow(1+r, n)) / (Math.pow(1+r, n)-1);
+    const schedule = [];
+    let balance = P, cumP = 0, cumI = 0;
+    for (let i = 1; i <= n; i++) {
+      const interest = balance * r;
+      const principal = monthly - interest;
+      balance -= principal; cumP += principal; cumI += interest;
+      if (i % 12 === 0 || i === n) schedule.push({ year:i/12, balance:Math.max(0,balance), cumP, cumI });
+    }
+    return { monthly, schedule, total: monthly*n };
+  }
+
+  const principalEl = document.getElementById('principal'),
+        rateEl = document.getElementById('rate'),
+        termEl = document.getElementById('term');
+  let amortChart;
+
+  function updateCalc() {
+    const P = +principalEl.value, r = +rateEl.value, t = +termEl.value;
+    document.getElementById('principalVal').textContent = fmt$(P);
+    document.getElementById('rateVal').textContent = r.toFixed(1) + '%';
+    document.getElementById('termVal').textContent = t;
+
+    const { monthly, schedule, total } = calcLoan(P, r, t);
+    const totalI = total - P;
+    document.getElementById('monthly').textContent = fmt$(monthly);
+    document.getElementById('totalInterest').textContent = fmt$(totalI);
+    document.getElementById('totalPaid').textContent = fmt$(total);
+    document.getElementById('ratio').textContent = Math.round(totalI/P*100) + '%';
+
+    if (amortChart) {
+      amortChart.data.labels = schedule.map(s => 'Yr '+s.year);
+      amortChart.data.datasets[0].data = schedule.map(s => s.cumP);
+      amortChart.data.datasets[1].data = schedule.map(s => s.cumI);
+      amortChart.update('none');
+    }
+  }
+
+  function setScenario(p, r, t, btn) {
+    principalEl.value = p; rateEl.value = r; termEl.value = t;
+    document.querySelectorAll('.scenarios button').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    updateCalc();
+  }
+
+  [principalEl, rateEl, termEl].forEach(el => el.addEventListener('input', updateCalc));
+
+  Chart.defaults.font.family = "'Source Sans 3', sans-serif";
+  Chart.defaults.font.size = 12;
+  Chart.defaults.color = '#5e6670';
+  Chart.defaults.borderColor = '#e8e6e0';
+
+  window.addEventListener('DOMContentLoaded', () => {
+    amortChart = new Chart(document.getElementById('amortChart').getContext('2d'), {
+      type: 'line',
+      data: {
+        labels: [],
+        datasets: [
+          { label:'Cumulative principal paid', data:[], backgroundColor:'rgba(31,75,102,0.62)', borderColor:'#1f4b66', borderWidth:2, fill:true, tension:0.2, pointRadius:0 },
+          { label:'Cumulative interest paid', data:[], backgroundColor:'rgba(180,82,58,0.55)', borderColor:'#b4523a', borderWidth:2, fill:'-1', tension:0.2, pointRadius:0 }
+        ]
+      },
+      options: {
+        responsive:true, maintainAspectRatio:false,
+        interaction:{ mode:'index', intersect:false },
+        plugins:{ legend:{ position:'bottom', labels:{ padding:16, usePointStyle:true } } },
+        scales:{ x:{ grid:{ display:false } }, y:{ stacked:true, ticks:{ callback:v=>fmt$(v) } } }
+      }
+    });
+    updateCalc();
+  });
+</script>
+</body>
+</html>

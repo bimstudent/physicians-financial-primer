@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 03 — Private Loans &amp; Credit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script src="assets/vendor/chart.umd.min.js"></script>
+<meta name="description" content="Module 03 of The Physician&#x27;s Financial Primer — Private Loans &amp; Credit.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fin Primer">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-module="3">
+<header class="appbar">
+  <div class="appbar-inner">
+    <a href="index.html" aria-label="Home — all modules"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg><span>Home</span></a>
+    <span class="appbar-title"><span class="appbar-label">Module </span>03<span class="of"> of 07</span></span>
+    <button type="button" data-open-menu aria-haspopup="dialog" aria-controls="moduleMenu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span>Modules</span></button>
+  </div>
+  <div class="appbar-progress" aria-hidden="true"><span></span></div>
+</header>
+<dialog class="module-menu" id="moduleMenu" aria-label="All modules">
+  <div class="module-menu-head"><span>All modules</span><button type="button" class="module-menu-close" aria-label="Close menu">×</button></div>
+  <ol>
+      <li><a class="home-link" href="index.html"><span class="n">⌂</span><span class="t">Home — all modules</span></a></li>
+      <li><a href="1-money-before-med-school.html"><span class="n">01</span><span class="t">Money Before Med School</span></a></li>
+      <li><a href="2-federal-loans.html"><span class="n">02</span><span class="t">Federal Loans Under the 2026 Rules</span></a></li>
+      <li><a href="3-private-loans-credit.html" aria-current="page"><span class="n">03</span><span class="t">Private Loans &amp; Credit</span></a></li>
+      <li><a href="4-repayment-strategy.html"><span class="n">04</span><span class="t">Repayment, Forgiveness &amp; Strategy</span></a></li>
+      <li><a href="5-budgeting.html"><span class="n">05</span><span class="t">Budgeting on a Student &amp; Resident Salary</span></a></li>
+      <li><a href="6-investing.html"><span class="n">06</span><span class="t">Investing &amp; Long-Term Wealth</span></a></li>
+      <li><a href="7-wellness.html"><span class="n">07</span><span class="t">When the Numbers Feel Overwhelming</span></a></li>
+  </ol>
+</dialog>
+<div class="container">
+  <header class="masthead">
+    <div class="masthead-top">
+      <span>Vol. 01 · Module Three</span>
+      <a href="index.html">← Home</a>
+      <span>Business in Medicine Club</span>
+    </div>
+    <h1 class="title">Private Loans <em>&amp;</em> Credit</h1>
+    <p class="subtitle">When federal isn't enough — how the private lending market actually works, what cosigners are agreeing to, and the difference between a teaser rate and a trap.</p>
+  </header>
+
+  <nav class="toc">
+    <h4>In this module</h4>
+    <ol>
+      <li><a href="#why">Why this matters more now</a></li>
+      <li><a href="#vs">Federal vs. private: the real differences</a></li>
+      <li><a href="#credit">How credit actually works</a></li>
+      <li><a href="#checks">Soft vs. hard credit checks</a></li>
+      <li><a href="#cosigner">The cosigner conversation</a></li>
+      <li><a href="#rates">Fixed vs. variable ("window") rates</a></li>
+      <li><a href="#shopping">Shopping for a private lender</a></li>
+      <li><a href="#takeaways">What to remember</a></li>
+    </ol>
+  </nav>
+
+  <section id="why">
+    <div class="section-label">§ 01 — Context</div>
+    <h2>Why private loans are now part of nearly every medical student's plan</h2>
+    <p class="lede">Before July 2026, federal loans could cover most students' full Cost of Attendance through Grad PLUS. After July 2026, professional students are capped at $50,000/year in federal loans, with a $200,000 aggregate limit for graduate/professional borrowing and a $257,500 overall lifetime cap that includes all federal loans (undergraduate + graduate, including any amounts previously forgiven, repaid, canceled, or discharged). <strong>At many medical schools, the $50,000 annual cap alone is less than a single year of COA.</strong> Federal borrowing during undergrad also counts against the $257,500 lifetime cap, though for most incoming students undergrad balances still leave meaningful room for medical school borrowing — check your remaining eligibility with the FA office. The math typically forces a gap, and private loans are how most students fill it.</p>
+
+    <p>This module exists because a generation of medical students didn't have to think hard about private loans — and the new cohort does. The decisions you make here (which lender, fixed or variable, cosigner or no, hard credit check timing) compound over twenty years just like federal interest does.</p>
+
+    <div class="pull">A private loan is a contract with a company whose profit motive is your interest payment. That's not sinister — it's how lending works — but it shapes everything that follows.</div>
+  </section>
+
+  <section id="vs">
+    <div class="section-label">§ 02 — Comparison</div>
+    <h2>Federal vs. private: the real differences</h2>
+    <p>These look superficially similar — both lend you money for school and charge interest — but the trade-offs are not symmetric. Borrow federal first to the maximum, then turn to private for the gap.</p>
+
+    <div class="table-scroll table-scroll--wide"><table>
+      <thead><tr><th>Feature</th><th>Federal (Direct Unsubsidized)</th><th>Private</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Interest rate</strong></td>
+          <td>Fixed; set by Congress annually. Same for every borrower.</td>
+          <td>Credit-based; depends on you and any cosigner. Can be fixed or variable.</td>
+        </tr>
+        <tr>
+          <td><strong>Credit check</strong></td>
+          <td>None required for Direct Unsubsidized.</td>
+          <td>Hard credit check required. Usually a cosigner needed unless you have established credit and income.</td>
+        </tr>
+        <tr>
+          <td><strong>In-school deferment</strong></td>
+          <td>Automatic; interest still accrues but no payments required.</td>
+          <td>Varies by lender. Some allow full deferment, some require interest-only payments, some require full payments.</td>
+        </tr>
+        <tr>
+          <td><strong>Income-driven repayment</strong></td>
+          <td>Available (new RAP plan under 2026 rules).</td>
+          <td>Not available. Payment is fixed by contract.</td>
+        </tr>
+        <tr>
+          <td><strong>PSLF eligibility</strong></td>
+          <td>Yes, if you meet employment and payment requirements.</td>
+          <td>No. Private loans are never PSLF-eligible.</td>
+        </tr>
+        <tr>
+          <td><strong>Death &amp; disability discharge</strong></td>
+          <td>Yes — federal loans are discharged.</td>
+          <td>Varies by lender. Many discharge on borrower death; cosigner may still be liable in some cases.</td>
+        </tr>
+        <tr>
+          <td><strong>Hardship deferment</strong></td>
+          <td>Defined federal options (deferment, forbearance, IDR).</td>
+          <td>Varies by lender. Often limited and not guaranteed.</td>
+        </tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="credit">
+    <div class="section-label">§ 03 — Foundations</div>
+    <h2>How credit actually works</h2>
+    <p>Before you can shop for a private loan, you need to understand how lenders evaluate you. This is a quick orientation for someone starting from zero.</p>
+
+    <dl class="terms">
+      <div class="term">
+        <dt>Credit Report</dt>
+        <dd>A record of your borrowing history maintained by three companies (Equifax, Experian, TransUnion). Lists credit accounts, payment history, balances, and inquiries.</dd>
+      </div>
+      <div class="term">
+        <dt>Credit Score</dt>
+        <dd>A three-digit number (typically 300–850) summarizing your credit report. FICO is the most common scoring model. Higher is better. Lenders use it to set your interest rate.</dd>
+      </div>
+      <div class="term">
+        <dt>Credit Inquiry</dt>
+        <dd>A record on your credit report showing that someone checked your credit. Comes in two types — soft and hard — which matter very differently.</dd>
+      </div>
+      <div class="term">
+        <dt>Credit Utilization</dt>
+        <dd>The percentage of your available credit limit you're using. Keeping it under ~30% generally helps your score.</dd>
+      </div>
+    </dl>
+
+    <h3 style="margin-top:32px;">FICO score ranges, and what they signal to a lender</h3>
+    <p>The most common scoring model — FICO — uses five named tiers. Where you land determines whether you'll get a competitive rate, an expensive one, or no approval at all without a cosigner.</p>
+
+    <div class="table-scroll table-scroll--wide"><table>
+      <thead><tr><th>FICO range</th><th>Designation</th><th>What it means for borrowing</th></tr></thead>
+      <tbody>
+        <tr><td class="num">800–850</td><td><strong>Exceptional</strong></td><td>Most competitive interest rates available. Typically the rates lenders advertise.</td></tr>
+        <tr><td class="num">740–799</td><td><strong>Very good</strong></td><td>Better-than-average rates. Strong approval odds across most lenders.</td></tr>
+        <tr><td class="num">670–739</td><td><strong>Good</strong></td><td>Roughly average rates. Most lenders will approve.</td></tr>
+        <tr><td class="num">580–669</td><td><strong>Fair</strong></td><td>Higher-than-average rates — you'll pay more to borrow. May need a cosigner for the best terms.</td></tr>
+        <tr><td class="num">300–579</td><td><strong>Poor</strong></td><td>Subprime rates if approved at all. Likely needs a cosigner; some lenders will decline outright.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 style="margin-top:32px;">What lenders look at</h3>
+    <p>Roughly, in order of weight: payment history (do you pay on time?), amounts owed (utilization), length of credit history (how long have you been borrowing?), credit mix (different types of credit), and new credit (recent inquiries and accounts).</p>
+
+    <p>If you have no credit history, you're not "bad credit" — you're <em>unscorable</em>. Different problem, similar consequence: most private lenders won't approve you without a cosigner.</p>
+
+    <h3 style="margin-top:24px;">Building credit before med school</h3>
+    <p>The simplest reliable path: a single credit card used responsibly. Use it for small recurring expenses, pay the statement balance in full every month, never carry a balance. A year of this builds the history that gets you better loan terms — or eliminates the need for a cosigner.</p>
+
+    <p>You're entitled to a free copy of each of your three credit reports every year at <a class="external" href="https://www.annualcreditreport.com" target="_blank" rel="noopener noreferrer">annualcreditreport.com</a>. Many credit card issuers and banks now offer free FICO score monitoring as well.</p>
+  </section>
+
+  <section id="checks">
+    <div class="section-label">§ 04 — The Critical Distinction</div>
+    <h2>Soft vs. hard credit checks</h2>
+    <p>This is the single most useful distinction to understand before you start contacting lenders.</p>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:0; margin:32px 0; border:1px solid var(--rule);" class="responsive-grid">
+      <div style="padding:28px; background:var(--paper-2); border-right:1px solid var(--rule);">
+        <h3 style="color:var(--moss);">Soft Check</h3>
+        <p style="font-size:15px; margin-bottom:8px;"><strong>Also called:</strong> soft pull, soft inquiry.</p>
+        <p style="font-size:15px; margin-bottom:8px;"><strong>What it does:</strong> Lets a lender see basic credit info to estimate rates without affecting your score.</p>
+        <p style="font-size:15px; margin-bottom:8px;"><strong>Affects your score?</strong> No.</p>
+        <p style="font-size:15px; margin-bottom:8px;"><strong>Visible to other lenders?</strong> No.</p>
+        <p style="font-size:15px;"><strong>Used for:</strong> Pre-qualification, rate estimates, background checks, your own credit monitoring.</p>
+      </div>
+      <div style="padding:28px; background:var(--paper);">
+        <h3 style="color:var(--accent);">Hard Check</h3>
+        <p style="font-size:15px; margin-bottom:8px;"><strong>Also called:</strong> hard pull, hard inquiry.</p>
+        <p style="font-size:15px; margin-bottom:8px;"><strong>What it does:</strong> Full credit review when you formally apply for credit.</p>
+        <p style="font-size:15px; margin-bottom:8px;"><strong>Affects your score?</strong> Yes — usually a small temporary drop (5–10 points). Effects fade within a year.</p>
+        <p style="font-size:15px; margin-bottom:8px;"><strong>Visible to other lenders?</strong> Yes — stays on your report for two years.</p>
+        <p style="font-size:15px;"><strong>Used for:</strong> Formal loan applications, new credit cards, mortgages, auto loans.</p>
+      </div>
+    </div>
+
+    <h3>How to know you're ready for a hard credit check</h3>
+    <p>Hard checks aren't dangerous — they're a normal part of borrowing — but you don't want to scatter them. Do them when:</p>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:8px 0;">• You've already used soft-check pre-qualifications to identify your top 2–3 lenders.</li>
+      <li style="padding:8px 0;">• You've decided you actually want to take a loan (not just shopping).</li>
+      <li style="padding:8px 0;">• Your cosigner (if needed) has agreed and is ready for their own credit check.</li>
+      <li style="padding:8px 0;">• You're within a focused window — most scoring models treat multiple student-loan inquiries within 14–45 days as a single inquiry, so cluster your applications.</li>
+    </ul>
+
+    <div class="alert">
+      <span class="tag">Practical tip</span>
+      <p>Use soft-check rate-shopping tools to narrow your options. Only run hard checks at the lenders you'd actually sign with. Avoid hard checks for anything else (credit cards, etc.) in the same window — they aren't grouped with student loan inquiries.</p>
+    </div>
+  </section>
+
+  <section id="cosigner">
+    <div class="section-label">§ 05 — The Conversation</div>
+    <h2>The cosigner conversation</h2>
+    <p>Medical school private loans often work differently from other consumer loans. Rather than qualifying you against current income (which, for a med student, is essentially zero), most medical-student lenders underwrite based on your <em>future earning potential</em> as a physician. Combined with a solid credit history and score, many students can qualify on their own without a cosigner.</p>
+
+    <p>That said, a cosigner with strong credit and income can meaningfully <strong>reduce your interest rate</strong> — often the practical reason to add one, even if you'd technically qualify without. The question isn't just "do I need one?" but "would having one save me enough to be worth the ask?"</p>
+
+    <p>The standard cosigner — typically a parent, sometimes another relative — legally shares responsibility for the loan. Before you ask anyone to cosign, you and they should both understand exactly what they're agreeing to.</p>
+
+    <h3 style="margin-top:24px;">What a cosigner is signing up for</h3>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:10px 0; border-bottom:1px dashed rgba(26,20,16,0.15);">• <strong>Equal legal liability for the full loan.</strong> If you don't pay, they owe it. Period.</li>
+      <li style="padding:10px 0; border-bottom:1px dashed rgba(26,20,16,0.15);">• <strong>The loan appears on their credit report.</strong> It affects their debt-to-income ratio, which can make it harder for them to qualify for their own mortgages, car loans, or refinancing.</li>
+      <li style="padding:10px 0; border-bottom:1px dashed rgba(26,20,16,0.15);">• <strong>A hard credit check on them.</strong> Each application affects their credit too.</li>
+      <li style="padding:10px 0; border-bottom:1px dashed rgba(26,20,16,0.15);">• <strong>Your missed payments hit their credit.</strong> A 30-day late payment damages both scores.</li>
+      <li style="padding:10px 0;">• <strong>Difficulty getting released.</strong> Many lenders offer cosigner release after a certain number of on-time payments — but it's never automatic, and not all lenders allow it.</li>
+    </ul>
+
+    <h3>Questions to ask before someone cosigns</h3>
+    <div class="checklist">
+      <h4>For your potential cosigner</h4>
+      <ul>
+        <li>Do you understand that you are equally legally responsible for this entire loan?</li>
+        <li>Are you planning any major credit applications in the next 6–12 months (mortgage, refinance, car)? This loan will affect your debt-to-income calculations.</li>
+        <li>Do you have a financial cushion that could cover my payments if I couldn't?</li>
+        <li>If our relationship changes, are you comfortable still being financially bound to me?</li>
+      </ul>
+    </div>
+    <div class="checklist">
+      <h4>For the lender</h4>
+      <ul>
+        <li>What criteria do you use to determine whether a cosigner is needed?</li>
+        <li>Do you offer cosigner release? After how many on-time payments?</li>
+        <li>What income, credit, and other criteria does the borrower need to meet for release?</li>
+        <li>What happens to the cosigner if the borrower dies or becomes disabled?</li>
+        <li>Are there any circumstances where the cosigner is released automatically?</li>
+        <li>What's the difference in rate I'd get with vs. without a cosigner?</li>
+      </ul>
+    </div>
+
+    <div class="pull">"Cosign" sounds administrative. Legally and financially, your cosigner is borrowing the money alongside you. Honor that.</div>
+  </section>
+
+  <section id="rates">
+    <div class="section-label">§ 06 — The Math of Rates</div>
+    <h2>Fixed vs. variable ("window") rates</h2>
+    <p>Private lenders typically offer two rate types. Choosing between them is one of the highest-stakes decisions you'll make on a private loan.</p>
+
+    <dl class="terms">
+      <div class="term">
+        <dt>Fixed Rate</dt>
+        <dd>The interest rate is set when you take the loan and doesn't change. Your payments are predictable for the life of the loan.</dd>
+      </div>
+      <div class="term">
+        <dt>Variable Rate</dt>
+        <dd>The interest rate adjusts periodically (often monthly or quarterly) based on a benchmark index (like SOFR) plus a margin. Your rate — and payment — can go up or down.</dd>
+      </div>
+      <div class="term">
+        <dt>"Window" or Teaser Rate</dt>
+        <dd>A promotional variable rate that starts low and can adjust upward over time. The "window" refers to the period before the rate begins floating with the market.</dd>
+      </div>
+      <div class="term">
+        <dt>Rate Cap</dt>
+        <dd>The maximum rate a variable loan can reach. Often quite high (e.g., 14%+). Doesn't help you in everyday conditions — it just prevents catastrophe.</dd>
+      </div>
+    </dl>
+
+    <h3 style="margin-top:32px;">The pitch and the reality</h3>
+    <p>A lender will offer you a variable rate that's lower than their fixed rate at the same moment — say, 6.5% variable vs. 8.5% fixed. The variable rate looks like a clear win. <strong>It's a bet.</strong> You're betting that benchmark rates won't rise enough over the life of the loan to wipe out the early savings.</p>
+
+    <p>For a 10-year medical-student loan that won't be paid for during school and residency, the variable bet has a long time horizon. Rates can move significantly over 15+ years. The same variable loan that started at 6.5% can settle in the 9-11% range after a rate cycle.</p>
+
+    <div class="interactive">
+      <div class="interactive-label">Try it</div>
+      <h3 style="margin-bottom:8px;">Fixed vs. variable rate explorer</h3>
+      <p style="margin-bottom:16px;">$50,000 loan, 10-year term, deferred until repayment begins. The variable loan's effective rate is modeled as the average of its starting rate and its eventual settled rate — both sliders affect the total cost.</p>
+
+      <div class="controls">
+        <div class="control">
+          <label>Fixed rate offered <span class="val" id="fxVal">8.5%</span></label>
+          <input type="range" id="fx" min="5" max="12" step="0.1" value="8.5">
+        </div>
+        <div class="control">
+          <label>Variable starting rate <span class="val" id="varStartVal">6.5%</span></label>
+          <input type="range" id="varStart" min="3" max="10" step="0.1" value="6.5">
+        </div>
+        <div class="control">
+          <label>Where variable averages over life <span class="val" id="vaVal">9.0%</span></label>
+          <input type="range" id="va" min="3" max="14" step="0.1" value="9.0">
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="label">Fixed total cost</div>
+          <div class="value" id="fxTotal">$74,461</div>
+        </div>
+        <div class="stat">
+          <div class="label">Variable total cost</div>
+          <div class="value accent" id="vTotal">$75,995</div>
+        </div>
+        <div class="stat">
+          <div class="label">Difference</div>
+          <div class="value moss" id="diff">+$1,534</div>
+        </div>
+        <div class="stat">
+          <div class="label">Better choice</div>
+          <div class="value" id="winner" style="font-size:22px;">Fixed</div>
+        </div>
+      </div>
+      <p style="font-size:13px; opacity:0.7; margin-top:8px;">Simplified illustration. Real variable rates fluctuate continuously, not by a single average. The point isn't precision — it's understanding that the variable's outcome is unknown when you sign.</p>
+    </div>
+
+    <h3 style="margin-top:32px;">When fixed wins</h3>
+    <p>For long-horizon medical student loans where you won't refinance soon, the value of predictability is high. The variable rate has to stay favorable over a very long window for the math to work.</p>
+
+    <h3 style="margin-top:16px;">When variable might make sense</h3>
+    <p>Short repayment timelines (you plan to refinance or aggressively pay down within a few years), strong personal financial cushion to absorb rate hikes, or specific market conditions a financial advisor flags. None of these typically describe a first-year medical student.</p>
+  </section>
+
+  <section id="shopping">
+    <div class="section-label">§ 07 — The Decision</div>
+    <h2>Shopping for a private lender</h2>
+    <p>The mechanics of doing this well, in order:</p>
+
+    <div class="checklist">
+      <h4>The lender-shopping sequence</h4>
+      <ul>
+        <li>Confirm with your FA office that you've exhausted institutional aid and federal eligibility first.</li>
+        <li>Review your school's preferred lender list (see below) as a starting point — these are vetted by your school but not your only options.</li>
+        <li>Use soft-check pre-qualification tools at 4–6 lenders to estimate rates. Most major lenders offer this.</li>
+        <li>Compare fixed-rate APRs (not introductory variable or "teaser/window" rates) side by side. APR includes fees.</li>
+        <li>Check the fine print: in-school deferment options, cosigner release policies, death/disability discharge, hardship provisions.</li>
+        <li>Confirm cosigner (if needed) is informed and ready.</li>
+        <li>Cluster hard credit checks at your top 2–3 lenders within a 14-day window.</li>
+        <li>Read the entire loan agreement before signing. Yes, the entire thing.</li>
+      </ul>
+    </div>
+
+    <div class="admin-placeholder">
+      <h4>Roseman's preferred lender list (to be inserted by FA office)</h4>
+      <p>Your school's financial aid office maintains a list of preferred private lenders that have been vetted for borrower protections, customer service, and competitive terms. You are not required to use a lender from this list — but it's a strong starting point. The FA office has offered to share this content; it will replace this section before publication.</p>
+    </div>
+
+    <h3 style="margin-top:32px;">Things to verify before signing any private loan</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Item</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td><strong>APR (not the rate)</strong></td><td>APR includes fees. A 7.5% rate with 4% fees is more expensive than an 8% rate with no fees.</td></tr>
+        <tr><td><strong>In-school payment requirements</strong></td><td>Some lenders require interest-only payments during school. Make sure you can afford them — or pick a deferment option.</td></tr>
+        <tr><td><strong>Cosigner release path</strong></td><td>If your cosigner expects release after 24-48 months of on-time payments, confirm the lender actually offers it and on what terms.</td></tr>
+        <tr><td><strong>Death/disability discharge</strong></td><td>Federal loans discharge automatically. Confirm what the private lender does — for you and for your cosigner.</td></tr>
+        <tr><td><strong>Late fees and grace periods</strong></td><td>What's the penalty for being a day late? What's the grace period before delinquency is reported?</td></tr>
+        <tr><td><strong>Hardship deferment</strong></td><td>If you experience financial hardship, what relief is available, for how long, and on what terms?</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="takeaways" class="takeaways">
+    <h3>What to carry forward</h3>
+    <ul>
+      <li>Federal loans first, always. Private loans only after federal caps and scholarships are exhausted.</li>
+      <li>Soft credit checks are free and don't affect your score. Use them to pre-qualify with multiple lenders before any hard checks.</li>
+      <li>Cosigners are full legal co-borrowers. Have the conversation honestly before anyone signs.</li>
+      <li>Variable rates are bets. For long horizons, fixed rates usually win.</li>
+      <li>Cluster your hard credit checks within a 14–45 day window so the scoring models treat them as one inquiry.</li>
+      <li>The lender's profit motive is your interest. Read the fine print as if you're going to be living inside it for 10–15 years — because you will.</li>
+    </ul>
+  </section>
+
+  <div class="disclaimer-block">
+    <p><strong>Disclaimer:</strong> These modules are designed to help you understand financial definitions and familiarize yourself with common financial terms. However, we are not financial planners, and ultimately, all financial decisions are your responsibility.</p>
+  </div>
+
+  <footer>
+    <span><a href="2-federal-loans.html"><span class="dir">Previous</span>Federal Loans</a></span>
+    <span><a href="4-repayment-strategy.html"><span class="dir">Next</span>Repayment &amp; Strategy</a></span>
+  </footer>
+</div>
+
+<script>
+  const fmt$ = n => '$' + Math.round(n).toLocaleString();
+  const calcMonthly = (P, annualR, years) => {
+    const r = annualR/100/12, n = years*12;
+    return P * (r * Math.pow(1+r, n)) / (Math.pow(1+r, n) - 1);
+  };
+  function updateRates() {
+    const fx = +document.getElementById('fx').value;
+    const vs = +document.getElementById('varStart').value;
+    const va = +document.getElementById('va').value;
+    document.getElementById('fxVal').textContent = fx.toFixed(1) + '%';
+    document.getElementById('varStartVal').textContent = vs.toFixed(1) + '%';
+    document.getElementById('vaVal').textContent = va.toFixed(1) + '%';
+
+    const P = 50000, t = 10;
+    // Effective variable rate: linear progression from starting rate to settled average
+    const effectiveVar = (vs + va) / 2;
+    const fxMonthly = calcMonthly(P, fx, t);
+    const vMonthly = calcMonthly(P, effectiveVar, t);
+    const fxTotal = fxMonthly * t * 12;
+    const vTotal = vMonthly * t * 12;
+    const diff = vTotal - fxTotal;
+
+    document.getElementById('fxTotal').textContent = fmt$(fxTotal);
+    document.getElementById('vTotal').textContent = fmt$(vTotal);
+    document.getElementById('diff').textContent = (diff>=0?'+':'-') + fmt$(Math.abs(diff));
+    document.getElementById('winner').textContent = diff >= 0 ? 'Fixed' : 'Variable';
+  }
+  ['fx','varStart','va'].forEach(id => document.getElementById(id).addEventListener('input', updateRates));
+  updateRates();
+</script>
+</body>
+</html>

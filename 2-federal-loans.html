@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 02 — Federal Loans Under the 2026 Rules</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script src="assets/vendor/chart.umd.min.js"></script>
+<meta name="description" content="Module 02 of The Physician&#x27;s Financial Primer — Federal Loans Under the 2026 Rules.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fin Primer">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-module="2">
+<header class="appbar">
+  <div class="appbar-inner">
+    <a href="index.html" aria-label="Home — all modules"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg><span>Home</span></a>
+    <span class="appbar-title"><span class="appbar-label">Module </span>02<span class="of"> of 07</span></span>
+    <button type="button" data-open-menu aria-haspopup="dialog" aria-controls="moduleMenu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span>Modules</span></button>
+  </div>
+  <div class="appbar-progress" aria-hidden="true"><span></span></div>
+</header>
+<dialog class="module-menu" id="moduleMenu" aria-label="All modules">
+  <div class="module-menu-head"><span>All modules</span><button type="button" class="module-menu-close" aria-label="Close menu">×</button></div>
+  <ol>
+      <li><a class="home-link" href="index.html"><span class="n">⌂</span><span class="t">Home — all modules</span></a></li>
+      <li><a href="1-money-before-med-school.html"><span class="n">01</span><span class="t">Money Before Med School</span></a></li>
+      <li><a href="2-federal-loans.html" aria-current="page"><span class="n">02</span><span class="t">Federal Loans Under the 2026 Rules</span></a></li>
+      <li><a href="3-private-loans-credit.html"><span class="n">03</span><span class="t">Private Loans &amp; Credit</span></a></li>
+      <li><a href="4-repayment-strategy.html"><span class="n">04</span><span class="t">Repayment, Forgiveness &amp; Strategy</span></a></li>
+      <li><a href="5-budgeting.html"><span class="n">05</span><span class="t">Budgeting on a Student &amp; Resident Salary</span></a></li>
+      <li><a href="6-investing.html"><span class="n">06</span><span class="t">Investing &amp; Long-Term Wealth</span></a></li>
+      <li><a href="7-wellness.html"><span class="n">07</span><span class="t">When the Numbers Feel Overwhelming</span></a></li>
+  </ol>
+</dialog>
+<div class="container">
+  <header class="masthead">
+    <div class="masthead-top">
+      <span>Vol. 01 · Module Two</span>
+      <a href="index.html">← Home</a>
+      <span>Business in Medicine Club</span>
+    </div>
+    <h1 class="title">Federal Loans <em>Under</em> the 2026 Rules</h1>
+    <p class="subtitle">A working primer on the federal student loan system you'll actually inherit — the OBBBA framework — and the math that governs every dollar you borrow.</p>
+  </header>
+
+  <nav class="toc">
+    <h4>In this module</h4>
+    <ol>
+      <li><a href="#what">What a federal loan actually is</a></li>
+      <li><a href="#obbba">What changed on July 1, 2026</a></li>
+      <li><a href="#grandfather">Are you a "new borrower"?</a></li>
+      <li><a href="#anatomy">The four numbers</a></li>
+      <li><a href="#interest">How interest actually grows</a></li>
+      <li><a href="#capitalization">The capitalization trap</a></li>
+      <li><a href="#simulator">Interactive: accrual simulator</a></li>
+      <li><a href="#takeaways">What to remember</a></li>
+    </ol>
+  </nav>
+
+  <section id="what">
+    <div class="section-label">§ 01 — Foundations</div>
+    <h2>What a federal student loan actually is</h2>
+    <p class="lede">A federal student loan is money the U.S. Department of Education lends you to pay for school. It is a real legal obligation — you sign a promissory note, the funds disburse through your school, and you pay it back with interest. <strong>It is not a grant, not a scholarship, and not "free money for school."</strong> Treat it accordingly.</p>
+
+    <p>Federal loans for medical students are <em>Direct Unsubsidized Loans</em>. Two important features:</p>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:8px 0;">• <strong>Unsubsidized</strong> means interest accrues from the day the loan disburses — including while you're still in school. Subsidized loans (where the government covers interest during school) are no longer available to graduate or professional students.</li>
+      <li style="padding:8px 0;">• <strong>Direct</strong> means the lender is the federal government. Not a bank.</li>
+    </ul>
+
+    <p>You'll work with a <strong>loan servicer</strong> — a private company contracted by the government to handle billing, payment processing, and customer service. Common servicers include MOHELA, Nelnet, and EdFinancial. Your servicer is not your lender; the federal government is.</p>
+  </section>
+
+  <section id="obbba">
+    <div class="section-label">§ 02 — The Shift</div>
+    <h2>What changed on July 1, 2026</h2>
+    <p>In July 2025, Congress passed the <strong>One Big Beautiful Bill Act</strong> (OBBBA). Its student loan provisions took effect July 1, 2026 — meaning students entering medical school in Fall 2026 are the first cohort under the new framework.</p>
+
+    <div class="alert">
+      <span class="tag">Important</span>
+      <p>Federal regulations implementing OBBBA were still being finalized at publication. Specific definitions, proration rules, and edge-case treatment may evolve. Always confirm with <a class="external" href="https://studentaid.gov" target="_blank" rel="noopener noreferrer">studentaid.gov</a> and your FA office before acting.</p>
+    </div>
+
+    <h3 style="margin-top:32px;">The core changes for medical students</h3>
+    <div class="compare">
+      <div class="old">
+        <h4>Before July 1, 2026</h4>
+        <ul>
+          <li>Direct Unsubsidized: $20,500/year base, plus an additional health-professions increase for MD students ($20,000 for a 9-month year or $26,667 for a 12-month year) — total ~$40,500 (9-mo) or ~$47,167 (12-mo) per year</li>
+          <li>Grad PLUS available to fill the rest of cost of attendance</li>
+          <li>Multiple income-driven repayment plans (SAVE, PAYE, IBR, ICR)</li>
+          <li>Standard, Graduated, and Extended repayment plans available</li>
+          <li>Aggregate Unsubsidized limit for health-professions programs: $224,000</li>
+        </ul>
+      </div>
+      <div class="new">
+        <h4>On or after July 1, 2026</h4>
+        <ul>
+          <li>Direct Unsubsidized for professional students: $50,000/year</li>
+          <li>$200,000 aggregate limit for graduate/professional borrowing (all subsidized + unsubsidized combined)</li>
+          <li>$257,500 lifetime cap across all federal student loans — including undergraduate borrowing, and including amounts previously forgiven, repaid, canceled, or discharged</li>
+          <li>Grad PLUS eliminated for new borrowers</li>
+          <li>Only two repayment plans: Tiered Standard Plan, or new Repayment Assistance Plan (RAP)</li>
+          <li>SAVE, PAYE, IBR not available to new borrowers</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pull">A practical implication: for many medical schools, the new $50,000 annual federal cap will fall <em>below</em> the full cost of attendance. The gap must be funded by scholarships, savings, or — most often — private loans. Module 3 takes this up in detail.</div>
+
+    <h3 style="margin-top:32px;">PSLF still exists</h3>
+    <p>The Public Service Loan Forgiveness program survives the 2026 changes. It still forgives the remaining federal loan balance after 120 qualifying payments while working full-time for a qualifying employer (government, 501(c)(3) nonprofit, etc.). However, the underlying repayment plans you can use to qualify are different under the new rules — Module 4 covers this.</p>
+  </section>
+
+  <section id="grandfather">
+    <div class="section-label">§ 03 — Status</div>
+    <h2>Are you a "new borrower" under the new rules?</h2>
+    <p>Whether you fall under the old framework or the new one is the single most important question to answer about your loans right now. It determines what you can borrow, how you can repay, and what forgiveness paths are open to you.</p>
+
+    <h3>You are a <em>new borrower</em> (new rules apply) if:</h3>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:8px 0;">• You take out your first federal student loan on or after July 1, 2026, <em>or</em></li>
+      <li style="padding:8px 0;">• You consolidate existing federal loans on or after July 1, 2026, <em>or</em></li>
+      <li style="padding:8px 0;">• You begin a new degree program (e.g., enter med school after undergrad or another graduate program) on or after July 1, 2026 — even if you had federal loans for undergrad or another graduate program.</li>
+    </ul>
+
+    <h3 style="margin-top:24px;">You may be partially grandfathered if:</h3>
+    <p>You were already enrolled in a degree program and had borrowed federal loans for it before July 1, 2026. In that case you may continue to borrow under the old terms — Grad PLUS, old annual limits — for the remainder of your program, up to roughly three additional years per current guidance.</p>
+
+    <p>For a typical incoming medical student in Fall 2026: <strong>you are a new borrower</strong>, and the new rules apply to you from day one. For a current third-year medical student who borrowed federal loans for their MS1 year: you may be able to finish your MD program under the old rules.</p>
+
+    <div class="alert">
+      <span class="tag">Verify</span>
+      <p>Grandfathering is fact-specific and regulatory details are still being clarified. Your financial aid office is the authoritative source on which framework applies to your specific situation. Ask before assuming.</p>
+    </div>
+  </section>
+
+  <section id="anatomy">
+    <div class="section-label">§ 04 — Vocabulary</div>
+    <h2>The four numbers</h2>
+    <p>Every loan, federal or private, is described by the same four numbers. Internalize them; everything else is annotation.</p>
+
+    <dl class="terms">
+      <div class="term">
+        <dt>Principal <span class="pronounce">/prin · si · pəl/</span></dt>
+        <dd>The amount you originally borrowed. The base on which interest is calculated. Every payment is split between this and interest.</dd>
+      </div>
+      <div class="term">
+        <dt>Interest Rate <span class="pronounce">/in · trist/</span></dt>
+        <dd>The annual percentage charged on the unpaid principal. Federal rates for graduate and professional students typically sit around 8-9% — fixed at the time of disbursement.</dd>
+      </div>
+      <div class="term">
+        <dt>Term <span class="pronounce">/tərm/</span></dt>
+        <dd>The length of time over which the loan is repaid. Under the Tiered Standard Plan, terms range from 10 to 25 years based on amount borrowed. The new RAP plan runs 30 years.</dd>
+      </div>
+      <div class="term">
+        <dt>Capitalization <span class="pronounce">/kap · i · tə · lə · zay · shən/</span></dt>
+        <dd>The moment unpaid interest gets <em>added to your principal</em>, becoming new principal that itself accrues interest. The mechanism behind most "how did I owe more than I borrowed?" stories.</dd>
+      </div>
+    </dl>
+
+    <p>One more term you'll encounter: <strong>origination fee</strong>. The government charges a small percentage (roughly 1-4%, varies by loan type) that's subtracted from the loan amount at disbursement. If you borrow $50,000 with a 1.057% origination fee, you receive about $49,470 — but you owe $50,000.</p>
+  </section>
+
+  <section id="interest">
+    <div class="section-label">§ 05 — Mechanics</div>
+    <h2>How interest actually grows</h2>
+    <p>Federal student loans use <strong>simple daily interest</strong>. Each day, your loan accrues a small slice of interest based on the current principal. The formula is unromantic:</p>
+
+    <div class="pull" style="font-family:var(--mono); font-style:normal; font-size:17px;">
+      daily interest = (principal × annual interest rate) ÷ 365
+    </div>
+
+    <p>On a $40,000 loan at 8.5%, that's about <strong>$9.32 per day</strong>. Roughly $283 a month. <em>Before</em> you make a single payment. During medical school and most residency programs, that daily clock is doing most of the talking.</p>
+
+    <p>Here's the trajectory: a $200,000 loan at 8.5%, under three different timing strategies — paying interest during training versus deferring for different lengths — each followed by a 10-year repayment.</p>
+
+    <div class="chart-wrap">
+      <canvas id="growthChart"></canvas>
+    </div>
+  </section>
+
+  <section id="capitalization">
+    <div class="section-label">§ 06 — The Trap</div>
+    <h2>Capitalization, or: why your balance might grow during residency</h2>
+    <p>Here is the single most misunderstood concept in medical school debt.</p>
+
+    <p>During school and most residency programs, you typically don't make payments on unsubsidized federal loans. But <strong>interest still accrues every single day.</strong> That accrued interest sits in a separate bucket — not yet part of your principal.</p>
+
+    <p>Then, at a "capitalization event" — the end of your grace period, leaving a deferment, consolidating loans, certain repayment plan transitions — that bucket gets dumped <em>into your principal</em>. From that moment on, you pay interest on your interest.</p>
+
+    <div class="pull">A $200,000 loan at 8.5%, accruing untouched through four years of medical school plus three years of residency, capitalizes to roughly <strong>$354,000</strong> — before your first attending paycheck.</div>
+
+    <h3 style="margin-top:32px;">A worked example</h3>
+    <div class="table-scroll table-scroll--wide"><table>
+      <thead>
+        <tr><th>Year</th><th>Status</th><th class="num">Principal</th><th class="num">Accrued interest</th><th class="num">Total owed</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>0</td><td>Matriculation</td><td class="num">$0</td><td class="num">$0</td><td class="num">$0</td></tr>
+        <tr><td>4</td><td>MD graduation</td><td class="num">$200,000</td><td class="num">$34,000</td><td class="num">$234,000</td></tr>
+        <tr><td>5</td><td>Intern year</td><td class="num">$200,000</td><td class="num">$53,890</td><td class="num">$253,890</td></tr>
+        <tr><td>7</td><td>PGY-3 / capitalization</td><td class="num">$200,000</td><td class="num">$93,670</td><td class="num">$293,670</td></tr>
+        <tr><td>7 + 1 day</td><td>Post-cap</td><td class="num">$293,670</td><td class="num">$0</td><td class="num">$293,670</td></tr>
+        <tr><td>8</td><td>Now compounding</td><td class="num">$293,670</td><td class="num">$24,962</td><td class="num">$318,632</td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:14px; opacity:0.7;">Simplified illustration assuming no payments and continuous accrual. Real timelines depend on subsidy status, plan choice, and current federal policy. Verify with studentaid.gov.</p>
+  </section>
+
+  <section id="simulator">
+    <div class="section-label">§ 07 — Interactive</div>
+    <h2>Accrual simulator</h2>
+    <p>Move the sliders. See how interest accumulates over a non-payment period (school and residency). This is what's happening to a federal loan while you're not paying it.</p>
+
+    <div class="interactive">
+      <div class="interactive-label">Try it</div>
+      <div class="controls">
+        <div class="control">
+          <label>Initial loan balance <span class="val" id="pVal">$50,000</span></label>
+          <input type="range" id="p" min="10000" max="200000" step="5000" value="50000">
+        </div>
+        <div class="control">
+          <label>Interest rate <span class="val" id="rVal">8.5%</span></label>
+          <input type="range" id="r" min="4" max="12" step="0.1" value="8.5">
+        </div>
+        <div class="control">
+          <label>Years of non-payment <span class="val" id="tVal">7</span></label>
+          <input type="range" id="t" min="1" max="10" step="1" value="7">
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="label">Daily interest</div>
+          <div class="value" id="daily">$11.64</div>
+        </div>
+        <div class="stat">
+          <div class="label">Total interest accrued</div>
+          <div class="value accent" id="totalInt">$29,750</div>
+        </div>
+        <div class="stat">
+          <div class="label">Balance after capitalization</div>
+          <div class="value moss" id="postCap">$79,750</div>
+        </div>
+        <div class="stat">
+          <div class="label">% growth before payment</div>
+          <div class="value" id="growth">59.5%</div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas id="accrChart"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section id="takeaways" class="takeaways">
+    <h3>What to carry forward</h3>
+    <ul>
+      <li>A federal loan is a contract with the U.S. government. Treat it accordingly.</li>
+      <li>If you take a new federal loan or begin a new program on or after July 1, 2026, you are a "new borrower" under the OBBBA rules.</li>
+      <li>New rules for professional students: $50,000 annual cap, $200,000 aggregate graduate/professional limit, $257,500 overall lifetime cap, no Grad PLUS, two repayment plans only (Tiered Standard or RAP).</li>
+      <li>Interest accrues daily on unsubsidized loans, from the day the loan disburses — including all of medical school and residency.</li>
+      <li>Capitalization is when accrued interest joins your principal. From that point on, you pay interest on interest. Avoid or delay capitalization events when possible.</li>
+      <li>For your specific situation, the FA office and studentaid.gov are the authorities. This module gives you the framework to ask the right questions.</li>
+    </ul>
+  </section>
+
+  <div class="disclaimer-block">
+    <p><strong>Disclaimer:</strong> These modules are designed to help you understand financial definitions and familiarize yourself with common financial terms. However, we are not financial planners, and ultimately, all financial decisions are your responsibility.</p>
+  </div>
+
+  <footer>
+    <span><a href="1-money-before-med-school.html"><span class="dir">Previous</span>Money Before Med School</a></span>
+    <span><a href="3-private-loans-credit.html"><span class="dir">Next</span>Private Loans &amp; Credit</a></span>
+  </footer>
+</div>
+
+<script>
+  const fmt$ = n => '$' + Math.round(n).toLocaleString();
+
+  const pEl = document.getElementById('p');
+  const rEl = document.getElementById('r');
+  const tEl = document.getElementById('t');
+  let accrChart;
+
+  function updateAccr() {
+    const P = +pEl.value, r = +rEl.value, t = +tEl.value;
+    document.getElementById('pVal').textContent = fmt$(P);
+    document.getElementById('rVal').textContent = r.toFixed(1) + '%';
+    document.getElementById('tVal').textContent = t;
+
+    const daily = P * (r/100) / 365;
+    const totalInt = P * (r/100) * t;
+    const post = P + totalInt;
+
+    document.getElementById('daily').textContent = '$' + daily.toFixed(2);
+    document.getElementById('totalInt').textContent = fmt$(totalInt);
+    document.getElementById('postCap').textContent = fmt$(post);
+    document.getElementById('growth').textContent = ((totalInt/P)*100).toFixed(1) + '%';
+
+    // Chart data — loan balance (flat) vs total balance (growing)
+    const years = [], loanBalData = [], totalBalData = [];
+    for (let y = 0; y <= t; y++) {
+      years.push('Yr ' + y);
+      loanBalData.push(P);
+      totalBalData.push(P + P * (r/100) * y);
+    }
+    if (accrChart) {
+      accrChart.data.labels = years;
+      accrChart.data.datasets[0].data = loanBalData;
+      accrChart.data.datasets[1].data = totalBalData;
+      accrChart.update('none');
+    }
+  }
+  [pEl, rEl, tEl].forEach(el => el.addEventListener('input', updateAccr));
+
+  Chart.defaults.font.family = "'Source Sans 3', sans-serif";
+  Chart.defaults.font.size = 12;
+  Chart.defaults.color = '#5e6670';
+  Chart.defaults.borderColor = '#e8e6e0';
+
+  window.addEventListener('DOMContentLoaded', () => {
+    accrChart = new Chart(document.getElementById('accrChart').getContext('2d'), {
+      type: 'line',
+      data: {
+        labels: [],
+        datasets: [
+          { label:'Original loan (principal)', data:[], borderColor:'#1f4b66', borderDash:[6,4], borderWidth:2.5, fill:false, pointRadius:0, tension:0 },
+          { label:'Total owed (principal + interest)', data:[], borderColor:'#b4523a', backgroundColor:'rgba(180,82,58,0.18)', borderWidth:2.5, fill:'-1', pointRadius:0, tension:0.2 }
+        ]
+      },
+      options: {
+        responsive:true, maintainAspectRatio:false,
+        interaction:{ mode:'index', intersect:false },
+        plugins:{ legend:{ position:'bottom', labels:{ padding:16, usePointStyle:true, font:{size:11} } } },
+        scales:{ x:{ grid:{ display:false } }, y:{ ticks:{ callback:v=>fmt$(v) } } }
+      }
+    });
+    updateAccr();
+
+    // Growth comparison — deferral scenarios
+    const P = 200000, r = 0.085, rm = r/12;
+    const totalYears = 20;
+
+    function buildTrajectory(deferYears, payInterestDuringDefer, repayYears) {
+      const arr = [];
+      // Defer phase (years 0 through deferYears)
+      for (let y = 0; y <= deferYears; y++) {
+        arr.push(payInterestDuringDefer ? P : P * (1 + r * y));
+      }
+      // Capitalize and amortize
+      let bal = arr[arr.length - 1];
+      const n = repayYears * 12;
+      const monthly = bal * (rm * Math.pow(1+rm, n)) / (Math.pow(1+rm, n) - 1);
+      const monthsLeft = (totalYears - deferYears) * 12;
+      for (let m = 1; m <= monthsLeft; m++) {
+        bal = bal * (1 + rm) - monthly;
+        bal = Math.max(0, bal);
+        if (m % 12 === 0) arr.push(bal);
+      }
+      while (arr.length < totalYears + 1) arr.push(0);
+      return arr;
+    }
+
+    const scen1 = buildTrajectory(8, true, 10);   // pay interest during school+residency
+    const scen2 = buildTrajectory(4, false, 10);  // defer 4 yrs (med school)
+    const scen3 = buildTrajectory(8, false, 10);  // defer 8 yrs (school + residency)
+
+    const yrs = Array.from({length: totalYears + 1}, (_, i) => 'Yr ' + i);
+
+    new Chart(document.getElementById('growthChart').getContext('2d'), {
+      type:'line',
+      data:{
+        labels:yrs,
+        datasets:[
+          { label:'Pay interest through school + residency', data:scen1, borderColor:'#1f4b66', borderWidth:2.5, pointRadius:0, fill:false, tension:0.3 },
+          { label:'Defer 4 yrs (med school only)', data:scen2, borderColor:'#c39a3e', borderWidth:2.5, pointRadius:0, fill:false, tension:0.3 },
+          { label:'Defer 8 yrs (school + residency)', data:scen3, borderColor:'#b4523a', borderWidth:2.5, pointRadius:0, fill:false, tension:0.3 }
+        ]
+      },
+      options:{
+        responsive:true, maintainAspectRatio:false,
+        interaction:{ mode:'index', intersect:false },
+        plugins:{
+          legend:{ position:'bottom', labels:{ padding:12, usePointStyle:true, font:{ size:10 } } },
+          title:{ display:true, text:'$200,000 loan at 8.5% — three deferral strategies', font:{ family:"'Source Serif 4',serif", size:15, weight:'normal', style:'normal' }, padding:{ bottom:2 } },
+          subtitle:{ display:true, text:'each followed by a 10-year repayment', font:{ size:10 }, padding:{ bottom:12 } }
+        },
+        scales:{ x:{ grid:{ display:false } }, y:{ ticks:{ callback:v=>fmt$(v) } } }
+      }
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 05 — Budgeting on Student &amp; Resident Salary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script src="assets/vendor/chart.umd.min.js"></script>
+<meta name="description" content="Module 05 of The Physician&#x27;s Financial Primer — Budgeting on a Student &amp; Resident Salary.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fin Primer">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/app.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body data-module="5">
+<header class="appbar">
+  <div class="appbar-inner">
+    <a href="index.html" aria-label="Home — all modules"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg><span>Home</span></a>
+    <span class="appbar-title"><span class="appbar-label">Module </span>05<span class="of"> of 07</span></span>
+    <button type="button" data-open-menu aria-haspopup="dialog" aria-controls="moduleMenu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span>Modules</span></button>
+  </div>
+  <div class="appbar-progress" aria-hidden="true"><span></span></div>
+</header>
+<dialog class="module-menu" id="moduleMenu" aria-label="All modules">
+  <div class="module-menu-head"><span>All modules</span><button type="button" class="module-menu-close" aria-label="Close menu">×</button></div>
+  <ol>
+      <li><a class="home-link" href="index.html"><span class="n">⌂</span><span class="t">Home — all modules</span></a></li>
+      <li><a href="1-money-before-med-school.html"><span class="n">01</span><span class="t">Money Before Med School</span></a></li>
+      <li><a href="2-federal-loans.html"><span class="n">02</span><span class="t">Federal Loans Under the 2026 Rules</span></a></li>
+      <li><a href="3-private-loans-credit.html"><span class="n">03</span><span class="t">Private Loans &amp; Credit</span></a></li>
+      <li><a href="4-repayment-strategy.html"><span class="n">04</span><span class="t">Repayment, Forgiveness &amp; Strategy</span></a></li>
+      <li><a href="5-budgeting.html" aria-current="page"><span class="n">05</span><span class="t">Budgeting on a Student &amp; Resident Salary</span></a></li>
+      <li><a href="6-investing.html"><span class="n">06</span><span class="t">Investing &amp; Long-Term Wealth</span></a></li>
+      <li><a href="7-wellness.html"><span class="n">07</span><span class="t">When the Numbers Feel Overwhelming</span></a></li>
+  </ol>
+</dialog>
+<div class="container">
+  <header class="masthead">
+    <div class="masthead-top">
+      <span>Vol. 01 · Module Five</span>
+      <a href="index.html">← Home</a>
+      <span>Business in Medicine Club</span>
+    </div>
+    <h1 class="title">Budgeting <em>on</em> Student &amp; Resident Salary</h1>
+    <p class="subtitle">How to build a budget when your "income" is loans, how to survive intern year on a real paycheck, and the lifestyle decisions that quietly compound into wealth — or into another decade of debt.</p>
+  </header>
+
+  <nav class="toc">
+    <h4>In this module</h4>
+    <ol>
+      <li><a href="#why">Why this matters more than people admit</a></li>
+      <li><a href="#student">The med student "income"</a></li>
+      <li><a href="#categories">The categories that move the needle</a></li>
+      <li><a href="#resident">Residency: a real (small) paycheck</a></li>
+      <li><a href="#traps">Three lifestyle traps</a></li>
+      <li><a href="#tracking">How to actually track</a></li>
+      <li><a href="#builder">Interactive: build a budget</a></li>
+      <li><a href="#takeaways">What to remember</a></li>
+    </ol>
+  </nav>
+
+  <section id="why">
+    <div class="section-label">§ 01 — Stakes</div>
+    <h2>Budgeting matters more in medicine than people admit</h2>
+    <p class="lede">A typical attending physician earns three to five times the median U.S. household income. That sounds like a problem that solves itself. <strong>It doesn't.</strong> The same population that earns at the 90th percentile also reports unusually high rates of financial stress, inadequate retirement savings, and debt that follows them well into their fifties.</p>
+
+    <p>The reason is structural. Medical training compresses a decade of delayed gratification — undergrad, med school, residency — and then releases you, in your early thirties, into a sudden six-figure income while carrying six-figure debt. The instinct after that long deferment is to spend like you've earned the rest. The math doesn't allow for it, but the impulse is strong, and almost everyone underestimates it.</p>
+
+    <div class="pull">Budgeting is not deprivation. It's the only tool that lets the next decade of your life be intentional rather than reactive.</div>
+  </section>
+
+  <section id="student">
+    <div class="section-label">§ 02 — Living on Debt</div>
+    <h2>The med student "income"</h2>
+    <p>Almost every medical student lives on borrowed money. That's not unusual — it's how the system is designed. But it creates a peculiar relationship with spending that's worth naming clearly.</p>
+
+    <p>Your loan disbursement <em>feels</em> like income. It arrives in your account in big lumps at the start of each semester, gets spent down over months, then a new lump arrives. The cadence is similar to a salary. The psychology is similar too.</p>
+
+    <p>It's not income. It's debt at roughly 8.5% interest, with the meter running from day one. Every $1,000 you "spend" today is closer to $2,500 you'll repay over the next ten to twenty-five years.</p>
+
+    <div class="alert">
+      <span class="tag">Mental model</span>
+      <p>Each dollar borrowed for living expenses today becomes roughly $1.50–$2.50 you owe at the end of your repayment term, depending on rates and time to repayment. A $400 monthly cell phone plan over four years of med school costs you closer to $35,000 once you've finished paying for it.</p>
+    </div>
+
+    <h3 style="margin-top:32px;">The two-question test before any non-essential purchase</h3>
+    <ul style="list-style:none; margin:16px 0 24px;">
+      <li style="padding:10px 0; border-bottom:1px dashed rgba(26,20,16,0.15);">1. <strong>Am I paying for this with a loan?</strong> If yes, mentally multiply the cost by ~2×.</li>
+      <li style="padding:10px 0;">2. <strong>Would I still buy it at that price?</strong> If yes, fine. If no, you have your answer.</li>
+    </ul>
+
+    <p>This isn't a vow of poverty. Plenty of small purchases pass the test. The point is interrupting the autopilot that treats loan dollars as ordinary dollars.</p>
+  </section>
+
+  <section id="categories">
+    <div class="section-label">§ 03 — Categories</div>
+    <h2>The categories that actually move the needle</h2>
+    <p>The vast majority of spending happens in a small number of categories. Focus there; the rest is noise.</p>
+
+    <div class="table-scroll table-scroll--wide"><table>
+      <thead><tr><th>Category</th><th>Typical share</th><th>Where the slack lives</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Housing</strong></td><td>30–40%</td><td>Roommates, location, modest unit. Single biggest lever.</td></tr>
+        <tr><td><strong>Food</strong></td><td>15–20%</td><td>Cooking vs. takeout. Often where students leak the most.</td></tr>
+        <tr><td><strong>Transportation</strong></td><td>10–15%</td><td>Used car vs. new, insurance shopping, walking/biking when possible.</td></tr>
+        <tr><td><strong>Subscriptions</strong></td><td>5–10%</td><td>The category everyone underestimates. Audit annually.</td></tr>
+        <tr><td><strong>Personal/social</strong></td><td>10–15%</td><td>Worth budgeting <em>for</em>, not eliminating. Med school is long.</td></tr>
+        <tr><td><strong>School-related</strong></td><td>5–10%</td><td>Books, USMLE prep, equipment. Some unavoidable; shop around.</td></tr>
+        <tr><td><strong>Health/insurance</strong></td><td>3–8%</td><td>Mostly fixed by school requirement; small variability.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 style="margin-top:32px;">A practical hierarchy of cuts</h3>
+    <p>If your loan budget feels too tight, attack in this order:</p>
+    <ol style="margin:16px 0 24px 20px;">
+      <li style="padding:6px 0;">Subscriptions you've forgotten. Audit your statements quarterly.</li>
+      <li style="padding:6px 0;">Food delivery. The markup is brutal; cooking saves dramatically.</li>
+      <li style="padding:6px 0;">Recurring small expenses (coffee, snacks). Sum these monthly before judging.</li>
+      <li style="padding:6px 0;">Housing. Hardest to change mid-year but biggest impact at lease renewal.</li>
+      <li style="padding:6px 0;">Transportation. Sell a car, refinance one, drop unnecessary insurance riders.</li>
+    </ol>
+
+    <p>Don't cut things that genuinely sustain you (the gym membership you use, the one social outlet that keeps you sane). The goal is a budget you can hold for years, not a punishment.</p>
+  </section>
+
+  <section id="resident">
+    <div class="section-label">§ 04 — Residency</div>
+    <h2>Residency: a real (small) paycheck</h2>
+    <p>Resident salary in the U.S. typically falls between $60,000 and $75,000 per year, varying by program location and PGY level. For most new residents, this will be the first real paycheck of their adult lives. It will <em>feel</em> like a lot. It is, and it isn't.</p>
+
+    <h3>The structural problem</h3>
+    <p>You're now earning around the U.S. median household income — while owing roughly $200,000–$400,000 in student debt that's continued growing. Meanwhile your job demands 60–80 hours a week, you may need to move to a new city, and the costs of professional life (licensing fees, board exams, conference travel, work attire) all kick in.</p>
+
+    <h3 style="margin-top:24px;">A working framework for resident year one</h3>
+    <ul style="list-style:none; margin:16px 0;">
+      <li style="padding:8px 0;">• <strong>Set your loan plan first.</strong> Most residents enroll in RAP (or whichever income-driven plan you're eligible for). Confirm your monthly payment in writing before income arrives.</li>
+      <li style="padding:8px 0;">• <strong>Open separate accounts.</strong> Checking for spending, savings for emergency fund, retirement account (more in Module 6). Keeping them visually separate matters.</li>
+      <li style="padding:8px 0;">• <strong>Build an emergency fund.</strong> Aim for three months of expenses in a high-yield savings account before doing anything else with surplus income.</li>
+      <li style="padding:8px 0;">• <strong>Start retirement contributions, even small ones.</strong> Most programs offer 403(b) or 457 plans, sometimes with matching. Free money is free money (Module 6).</li>
+      <li style="padding:8px 0;">• <strong>Resist the upgrade.</strong> Lifestyle decisions made in PGY-1 tend to ratchet upward and survive into attending years. Stay close to student-level expenses where possible.</li>
+    </ul>
+  </section>
+
+  <section id="traps">
+    <div class="section-label">§ 05 — Common Failure Modes</div>
+    <h2>Three lifestyle traps that catch new physicians</h2>
+
+    <div class="trap">
+      <h4>1. The "I've Earned It" Trap</h4>
+      <p>After a decade of deferred income, the first attending paycheck feels like a permission slip. New cars, larger apartments, expensive dinners — each individual choice seems modest against the salary. Cumulatively they cap your savings rate at a level that delays retirement by ten years. The trap isn't any single purchase; it's the upward ratchet of expectations that never resets.</p>
+    </div>
+
+    <div class="trap">
+      <h4>2. The Doctor Mortgage</h4>
+      <p>Lenders offer physicians special mortgage products with low or zero down payment requirements. Marketed as a benefit; functionally a marketing strategy. Buying an expensive house in PGY-1 — when you don't yet know if you'll like the city, the program, the specialty, or the partner — locks you into one of the largest reversible-but-costly decisions in personal finance. <strong>Renting through residency is usually the right answer.</strong></p>
+    </div>
+
+    <div class="trap">
+      <h4>3. The Comparison Spiral</h4>
+      <p>Your co-residents bought a house. Your med school classmates are vacationing in Europe. The attending who took you under their wing drives an expensive car. None of this tells you what those people's <em>balance sheets</em> look like. Many physicians are leveraged into lifestyles their incomes don't actually support. The visible spending is not data about anyone's financial health.</p>
+    </div>
+  </section>
+
+  <section id="tracking">
+    <div class="section-label">§ 06 — Mechanics</div>
+    <h2>How to actually track spending</h2>
+    <p>Budgeting only works if you measure it. Three approaches, in increasing order of effort:</p>
+
+    <h3>The low-effort version</h3>
+    <p>Use a single credit card (or a small set, used predictably) for everything you can. Pay it off in full monthly. At the end of each month, scan the statement and categorize spending mentally. Look for surprises. This is enough for many people.</p>
+
+    <h3 style="margin-top:24px;">The middle version</h3>
+    <p>Use a free or low-cost budgeting app (Monarch, YNAB, Copilot, the AAMC's free financial wellness tools) to auto-categorize transactions. Review weekly for 10 minutes. Catches subscriptions and impulse spending faster.</p>
+
+    <h3 style="margin-top:24px;">The high-effort version</h3>
+    <p>Zero-based budgeting (every dollar assigned a job before the month starts), envelope systems, detailed cash flow tracking. Effective for some people, overkill for others. If you've tried lighter approaches and they didn't stick, this might.</p>
+
+    <p style="margin-top:24px;">There's no "right" method. The right one is the one you'll actually do. <strong>A boring monthly statement scan beats an unused beautiful budgeting app every time.</strong></p>
+
+    <p>The AAMC offers free financial wellness tools and articles specifically for medical students and residents. Worth a look: <a href="https://students-residents.aamc.org/financial-aid" target="_blank" rel="noopener noreferrer" style="color:var(--accent);border-bottom:1px solid var(--accent);">AAMC Money Management Platform →</a></p>
+  </section>
+
+  <section id="builder">
+    <div class="section-label">§ 07 — Interactive</div>
+    <h2>Build a budget</h2>
+    <p>Toggle between med-student and resident modes. Move the sliders to see how the categories add up against your monthly "income." Look for the categories you'd want to revisit.</p>
+
+    <div class="interactive">
+      <div class="interactive-label">Try it</div>
+
+      <div class="mode-toggle">
+        <button id="modeStudent" class="active" onclick="setMode('student')">Med Student</button>
+        <button id="modeResident" onclick="setMode('resident')">Resident</button>
+      </div>
+
+      <div class="summary-bar">
+        <div class="stat">
+          <div class="label">Monthly inflow</div>
+          <div class="value" id="incomeVal">$3,800</div>
+        </div>
+        <div class="stat">
+          <div class="label">Monthly spending</div>
+          <div class="value" id="spendVal">$0</div>
+        </div>
+        <div class="stat">
+          <div class="label">Remaining / Over</div>
+          <div class="value" id="remainVal">$0</div>
+        </div>
+        <div class="stat">
+          <div class="label">Savings rate</div>
+          <div class="value" id="rateVal">0%</div>
+        </div>
+      </div>
+
+      <div class="budget-grid" id="budgetGrid"></div>
+
+      <div class="chart-wrap chart-wrap--doughnut">
+        <canvas id="budgetChart"></canvas>
+      </div>
+
+      <p id="budgetMsg" style="margin-top:16px; font-size:15px; opacity:0.85;"></p>
+    </div>
+  </section>
+
+  <section id="takeaways" class="takeaways">
+    <h3>What to carry forward</h3>
+    <ul>
+      <li>Loan dollars are not income dollars. Mentally inflate every borrowed dollar by 1.5×–2× before deciding.</li>
+      <li>Focus on the three biggest categories (housing, food, transportation). The rest is noise.</li>
+      <li>Residency is when lifestyle expectations get set for the next two decades. Stay closer to student spending than to attending spending.</li>
+      <li>The doctor mortgage is a marketing product, not a financial gift. Rent through residency unless you have unusually strong reasons.</li>
+      <li>Pick a tracking method you'll actually use. Boring and consistent beats sophisticated and abandoned.</li>
+      <li>Comparison spending is the most expensive habit in medicine, and the hardest to see. The lifestyle around you is not data about anyone's balance sheet.</li>
+    </ul>
+  </section>
+
+  <div class="disclaimer-block">
+    <p><strong>Disclaimer:</strong> These modules are designed to help you understand financial definitions and familiarize yourself with common financial terms. However, we are not financial planners, and ultimately, all financial decisions are your responsibility.</p>
+  </div>
+
+  <footer>
+    <span><a href="4-repayment-strategy.html"><span class="dir">Previous</span>Repayment &amp; Strategy</a></span>
+    <span><a href="6-investing.html"><span class="dir">Next</span>Investing</a></span>
+  </footer>
+</div>
+
+<script>
+  const studentCategories = [
+    { key:'housing', label:'Housing', max:2000, def:900 },
+    { key:'food', label:'Food', max:1000, def:500 },
+    { key:'transport', label:'Transportation', max:600, def:200 },
+    { key:'subs', label:'Subscriptions', max:300, def:80 },
+    { key:'school', label:'School-related', max:500, def:200 },
+    { key:'personal', label:'Personal/social', max:800, def:400 },
+    { key:'health', label:'Health/insurance', max:400, def:150 },
+    { key:'other', label:'Other', max:500, def:100 }
+  ];
+  const residentCategories = [
+    { key:'housing', label:'Housing', max:3500, def:1500 },
+    { key:'food', label:'Food', max:1500, def:700 },
+    { key:'transport', label:'Transportation', max:1000, def:400 },
+    { key:'subs', label:'Subscriptions', max:400, def:100 },
+    { key:'loans', label:'Loan payment (RAP)', max:1500, def:300 },
+    { key:'personal', label:'Personal/social', max:1200, def:500 },
+    { key:'health', label:'Health/insurance', max:500, def:250 },
+    { key:'retire', label:'Retirement savings', max:1500, def:400 },
+    { key:'other', label:'Other', max:800, def:200 }
+  ];
+
+  const legendPos = () => (window.matchMedia && window.matchMedia('(max-width: 640px)').matches) ? 'bottom' : 'right';
+  let currentMode = 'student';
+  let currentCats = studentCategories;
+  let income = 3800;
+  let chart;
+
+  function buildGrid() {
+    const grid = document.getElementById('budgetGrid');
+    grid.innerHTML = '';
+    currentCats.forEach(cat => {
+      const row = document.createElement('div');
+      row.className = 'budget-row';
+      row.innerHTML = `
+        <label>${cat.label} <span class="v" id="v_${cat.key}">$${cat.def}</span></label>
+        <input type="range" min="0" max="${cat.max}" step="25" value="${cat.def}" data-key="${cat.key}">
+      `;
+      grid.appendChild(row);
+    });
+    grid.querySelectorAll('input[type="range"]').forEach(el => el.addEventListener('input', update));
+  }
+
+  function setMode(mode) {
+    currentMode = mode;
+    currentCats = mode === 'student' ? studentCategories : residentCategories;
+    income = mode === 'student' ? 3800 : 5500;
+    document.getElementById('modeStudent').classList.toggle('active', mode === 'student');
+    document.getElementById('modeResident').classList.toggle('active', mode === 'resident');
+    document.getElementById('incomeVal').textContent = '$' + income.toLocaleString();
+    buildGrid();
+    update();
+  }
+
+  function update() {
+    const values = {}, labels = [], data = [];
+    document.querySelectorAll('#budgetGrid input').forEach(el => {
+      const k = el.dataset.key, v = +el.value;
+      values[k] = v;
+      document.getElementById('v_'+k).textContent = '$' + v.toLocaleString();
+      const cat = currentCats.find(c=>c.key===k);
+      labels.push(cat.label);
+      data.push(v);
+    });
+    const total = Object.values(values).reduce((a,b)=>a+b, 0);
+    const remain = income - total;
+    document.getElementById('spendVal').textContent = '$' + total.toLocaleString();
+    document.getElementById('remainVal').textContent = (remain<0?'-$':'$') + Math.abs(remain).toLocaleString();
+    document.getElementById('remainVal').className = 'value ' + (remain < 0 ? 'over' : 'under');
+    document.getElementById('rateVal').textContent = total > income ? '—' : Math.max(0, Math.round((remain/income)*100)) + '%';
+
+    let msg = '';
+    if (remain < 0) msg = `You're over by $${Math.abs(remain).toLocaleString()}/month. In student mode, this means more loan dollars consumed. In resident mode, this is debt accumulation. Find the slider to cut.`;
+    else if (remain < income * 0.05) msg = "Tight. You're surviving but not building. Consider whether the categories with most room are essential.";
+    else if (currentMode === 'resident' && (values.retire || 0) < 400) msg = "Comfortable on cash flow, but retirement savings are low for resident year. Module 6 covers why this matters.";
+    else if (currentMode === 'student') msg = "Every dollar saved here is a dollar you don't borrow at ~8.5% interest. The leftover above isn't 'savings' — it's loans you didn't take.";
+    else msg = "Healthy. You have room to build the emergency fund, attack debt, and save for the future.";
+    document.getElementById('budgetMsg').textContent = msg;
+
+    if (chart) {
+      chart.data.labels = labels;
+      chart.data.datasets[0].data = data;
+      chart.update('none');
+    }
+  }
+
+  Chart.defaults.font.family = "'Source Sans 3', sans-serif";
+  Chart.defaults.font.size = 12;
+  Chart.defaults.color = '#5e6670';
+  Chart.defaults.borderColor = '#e8e6e0';
+
+  window.addEventListener('DOMContentLoaded', () => {
+    chart = new Chart(document.getElementById('budgetChart').getContext('2d'), {
+      type:'doughnut',
+      data:{ labels:[], datasets:[{ data:[], backgroundColor:['#1f4b66','#5b8aa6','#a9c5d6','#b4523a','#dca38f','#c39a3e','#3d7558','#93b5a2','#6b7480'], borderColor:'#ffffff', borderWidth:2 }] },
+      options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{ position: legendPos(), labels:{ padding:12, font:{ size:11 } } } } }
+    });
+    setMode('student');
+    window.addEventListener('resize', () => {
+      const pos = legendPos();
+      if (chart && chart.options.plugins.legend.position !== pos) { chart.options.plugins.legend.position = pos; chart.update('none'); }
+    });
+  });
+</script>
+</body>
+</html>

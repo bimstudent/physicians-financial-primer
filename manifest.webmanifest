@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "The Physician's Financial Primer",
+  "short_name": "Fin Primer",
+  "description": "A seven-module financial literacy course for medical students: aid, federal and private loans under the 2026 rules, repayment, budgeting, investing, and the stress of debt.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4ede1",
+  "theme_color": "#f4ede1",
+  "categories": ["education", "finance"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
